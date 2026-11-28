@@ -1,0 +1,2315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Tao of Humanity — Yin & Yang Global Chronicles</title>
+    <meta name="description" content="Explore the Dual Ledger of Humankind: Builders of Peace & Global Flourishing (Yang) balanced alongside Chronicles of Historical Atrocities & Accountability (Yin).">
+    <meta name="theme-color" content="#121317">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Tao of Humanity">
+
+    <!-- Open Graph & Social Media Preview Cards -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="The Tao of Humanity — Yin & Yang Global Chronicles">
+    <meta property="og:description" content="To understand the light, one must acknowledge the shadow. Explore documented global peacebuilders alongside historical accountability records.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The Tao of Humanity — Yin & Yang Global Chronicles">
+    <meta name="twitter:description" content="Explore the Dual Ledger of Humankind: Builders of Harmony (Yang) & Chronicles of Accountability (Yin).">
+
+    <!-- Embedded Yin-Yang Favicon & PWA Manifest -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%2314161B' stroke='%23B8860B' stroke-width='4'/%3E%3Cpath d='M50,2 A48,48 0 0,0 50,98 A24,24 0 0,0 50,50 A24,24 0 0,1 50,2 Z' fill='%23FAF8F5'/%3E%3Ccircle cx='50' cy='26' r='7' fill='%2314161B'/%3E%3Ccircle cx='50' cy='74' r='7' fill='%23FAF8F5'/%3E%3C/svg%3E">
+    <link id="pwa-manifest-link" rel="manifest" href="">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel, Cormorant Garamond, and Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Cinzel', 'serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        yang: {
+                            bg: '#FAF8F5',
+                            card: '#FFFFFF',
+                            border: '#E6DFD3',
+                            gold: '#B8860B',
+                            goldLight: '#F3E5AB',
+                            sage: '#4A6B5D',
+                            ink: '#1F2421',
+                            muted: '#5C635E'
+                        },
+                        yin: {
+                            bg: '#0C0D10',
+                            card: '#14161B',
+                            border: '#262932',
+                            crimson: '#B93838',
+                            amber: '#C87D32',
+                            ink: '#ECEEF2',
+                            muted: '#9499A6'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Atmospheric Transitions & Yin-Yang SVG Interactions */
+        body {
+            transition: background-color 0.8s cubic-bezier(0.22, 1, 0.36, 1), color 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+            overflow-x: hidden;
+        }
+
+        /* Landing Realm Backgrounds */
+        body.mode-balance {
+            background: radial-gradient(circle at 50% 48%, #262930 0%, #121317 100%);
+            color: #F4F2ED;
+        }
+        body.mode-balance.hover-yang {
+            background: radial-gradient(circle at 38% 48%, #FDFBF7 0%, #EFE8D8 55%, #D6CCB8 100%);
+            color: #1F2421;
+        }
+        body.mode-balance.hover-yin {
+            background: radial-gradient(circle at 62% 48%, #16181F 0%, #090A0D 60%, #030304 100%);
+            color: #ECEEF2;
+        }
+
+        /* Active Realm Themes */
+        body.mode-yang {
+            background-color: #FAF8F5;
+            color: #1F2421;
+        }
+        body.mode-yin {
+            background-color: #0C0D10;
+            color: #ECEEF2;
+        }
+
+        /* Interactive Yin-Yang Symbol Styling */
+        .yinyang-wrapper {
+            transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), filter 0.8s ease;
+        }
+        .yinyang-wrapper:hover {
+            transform: scale(1.03);
+        }
+        .yinyang-half {
+            cursor: pointer;
+            transition: filter 0.45s ease, opacity 0.45s ease;
+        }
+        .yang-path:hover {
+            filter: drop-shadow(0 0 22px rgba(212, 175, 55, 0.65));
+        }
+        .yin-path:hover {
+            filter: drop-shadow(0 0 22px rgba(185, 56, 56, 0.55));
+        }
+
+        /* Smooth View Transitions */
+        @keyframes realmFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .view-hidden {
+            display: none !important;
+        }
+        .view-active {
+            animation: realmFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        /* Subtle Ambient Spin for Mini Nav Emblem */
+        .mini-yinyang {
+            transition: transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .mini-yinyang.rot-yang {
+            transform: rotate(0deg);
+        }
+        .mini-yinyang.rot-yin {
+            transform: rotate(180deg);
+        }
+        .mini-yinyang.rot-balance {
+            transform: rotate(90deg);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(135, 135, 135, 0.35);
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(135, 135, 135, 0.55);
+        }
+    </style>
+</head>
+<body class="mode-balance font-sans antialiased min-h-screen flex flex-col selection:bg-amber-500/20">
+
+    <!-- Persistent Floating Top Navigation Bar -->
+    <header id="top-nav" class="fixed top-0 left-0 right-0 z-40 px-4 sm:px-8 py-4 transition-all duration-500">
+        <div class="max-w-7xl mx-auto flex items-center justify-between gap-3">
+            <!-- Brand / Return to Balance -->
+            <button onclick="switchRealm('balance')" class="group flex items-center gap-3 px-3.5 py-2 rounded-full backdrop-blur-md border transition-all duration-300 shadow-sm
+                bg-white/10 border-white/15 hover:bg-white/20" id="nav-brand-btn" title="Return to Central Balance">
+                <svg id="mini-emblem" class="w-7 h-7 mini-yinyang rot-balance shrink-0" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="48" fill="#14161B" stroke="#B8860B" stroke-width="3"/>
+                    <path d="M50,2 A48,48 0 0,0 50,98 A24,24 0 0,0 50,50 A24,24 0 0,1 50,2 Z" fill="#FAF8F5"/>
+                    <circle cx="50" cy="26" r="7" fill="#14161B"/>
+                    <circle cx="50" cy="74" r="7" fill="#FAF8F5"/>
+                </svg>
+                <span class="font-display text-sm sm:text-base font-semibold tracking-wider">TAO OF HUMANITY</span>
+            </button>
+
+            <!-- Center / Right Realm Switcher Pill -->
+            <div class="flex items-center gap-1.5 sm:gap-2 p-1.5 rounded-full backdrop-blur-md border transition-all duration-300 shadow-sm bg-black/20 border-white/15" id="nav-pill-group">
+                <button onclick="switchRealm('yang')" id="btn-nav-yang" class="px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                    <span>Yang <span class="hidden md:inline">· Harmony</span></span>
+                </button>
+                <button onclick="switchRealm('balance')" id="btn-nav-balance" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">
+                    Balance
+                </button>
+                <button onclick="switchRealm('yin')" id="btn-nav-yin" class="px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-red-500"></span>
+                    <span>Yin <span class="hidden md:inline">· Accountability</span></span>
+                </button>
+                <button onclick="switchRealm('agora')" id="btn-nav-agora" class="px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                    <span>Agora <span class="hidden lg:inline">· Board</span></span>
+                </button>
+            </div>
+
+            <!-- Add Record & Utility Buttons -->
+            <div class="flex items-center gap-2">
+                <button onclick="copyShareSummary()" id="btn-nav-share" title="Copy Project Summary & Share Text" class="px-3 py-2 rounded-full text-xs sm:text-sm font-medium backdrop-blur-md border transition-all duration-300 flex items-center gap-1.5 shadow-sm bg-white/10 border-white/15 hover:bg-white/20">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/>
+                    </svg>
+                    <span class="hidden xl:inline">Share</span>
+                </button>
+                <button onclick="exportLedgerJSON()" id="btn-nav-export" title="Export Ledger as JSON" class="px-3 py-2 rounded-full text-xs sm:text-sm font-medium backdrop-blur-md border transition-all duration-300 flex items-center gap-1.5 shadow-sm bg-white/10 border-white/15 hover:bg-white/20">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+                    </svg>
+                    <span class="hidden xl:inline">Export</span>
+                </button>
+                <label id="btn-nav-import" title="Import Ledger JSON" class="cursor-pointer px-3 py-2 rounded-full text-xs sm:text-sm font-medium backdrop-blur-md border transition-all duration-300 flex items-center gap-1.5 shadow-sm bg-white/10 border-white/15 hover:bg-white/20">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/>
+                    </svg>
+                    <span class="hidden xl:inline">Import</span>
+                    <input type="file" accept=".json" class="sr-only" onchange="importLedgerJSON(event)">
+                </label>
+                <button onclick="openAddModal()" id="btn-nav-add" class="px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-medium backdrop-blur-md border transition-all duration-300 flex items-center gap-1.5 shadow-sm bg-white/10 border-white/15 hover:bg-white/20">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                    </svg>
+                    <span class="hidden sm:inline">Add Record</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- 1. LANDING VIEW: THE TAO / CENTRAL BALANCE                            -->
+    <!-- ===================================================================== -->
+    <main id="view-balance" class="view-section view-active flex-1 flex flex-col items-center justify-center px-4 pt-24 pb-12 min-h-screen relative">
+        <div class="max-w-4xl w-full mx-auto text-center flex flex-col items-center">
+            
+            <!-- Philosophical Epigraph -->
+            <p class="font-serif italic text-lg sm:text-xl opacity-80 mb-2 tracking-wide transition-colors duration-500" id="balance-quote">
+                “To understand the light, one must acknowledge the shadow; to honor the healers, one must remember the wounds.”
+            </p>
+            <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-widest uppercase mb-3 transition-colors duration-500">
+                The Dual Ledger of Humankind
+            </h1>
+            <p class="text-sm sm:text-base opacity-75 max-w-xl mx-auto mb-8 sm:mb-10 leading-relaxed">
+                Select a hemisphere of the Tao to explore documented global chronicles—either the architects of peace and human flourishing, or the sober record of atrocities and accountability.
+            </p>
+
+            <!-- Interactive SVG Yin-Yang Portal -->
+            <div class="relative flex flex-col md:flex-row items-center justify-center gap-6 md:gap-12 w-full my-2">
+                
+                <!-- Left Prompt (Yang - Heavenly Realm) -->
+                <div id="prompt-yang" onclick="switchRealm('yang')" class="cursor-pointer md:w-64 text-center md:text-right transition-all duration-500 opacity-85 hover:opacity-100 order-2 md:order-1 p-4 rounded-2xl border border-transparent hover:border-amber-500/30">
+                    <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-400 text-[11px] font-semibold uppercase tracking-widest mb-1.5">
+                        <span>Yang · <span id="portal-yang-count">12</span> Chronicles</span>
+                    </div>
+                    <h2 class="font-display text-lg sm:text-xl font-semibold mb-1">Builders of Harmony</h2>
+                    <p class="text-xs sm:text-sm opacity-80 leading-relaxed">
+                        Peace treaties, disease eradication, environmental stewardship, and global humanitarianism.
+                    </p>
+                    <span class="inline-flex items-center gap-1 mt-3 text-xs font-semibold text-amber-400">
+                        Enter Light &rarr;
+                    </span>
+                </div>
+
+                <!-- Center High-Craft Interactive SVG Yin-Yang -->
+                <div class="yinyang-wrapper relative w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96 shrink-0 order-1 md:order-2">
+                    <svg viewBox="0 0 200 200" class="w-full h-full drop-shadow-2xl overflow-visible" aria-label="Interactive Yin Yang Portal">
+                        <defs>
+                            <radialGradient id="yangGrad" cx="35%" cy="35%" r="70%">
+                                <stop offset="0%" stop-color="#FFFFFF"/>
+                                <stop offset="70%" stop-color="#FAF6EB"/>
+                                <stop offset="100%" stop-color="#EADBC0"/>
+                            </radialGradient>
+                            <radialGradient id="yinGrad" cx="65%" cy="65%" r="70%">
+                                <stop offset="0%" stop-color="#1E212B"/>
+                                <stop offset="65%" stop-color="#101217"/>
+                                <stop offset="100%" stop-color="#07080A"/>
+                            </radialGradient>
+                        </defs>
+
+                        <!-- Outer Subtle Halo Ring -->
+                        <circle cx="100" cy="100" r="98" fill="none" stroke="rgba(184, 134, 11, 0.35)" stroke-width="1"/>
+
+                        <!-- YANG HALF (Left / Top curve - Light & Gold) -->
+                        <g id="svg-yang-group" class="yinyang-half yang-path"
+                           onmouseenter="setBalanceHover('yang')"
+                           onmouseleave="setBalanceHover('none')"
+                           onclick="switchRealm('yang')"
+                           role="button"
+                           tabindex="0"
+                           aria-label="Enter the Heavenly Realm: Builders of Harmony and Global Good">
+                            <path d="M 100,4 A 96,96 0 0,0 100,196 A 48,48 0 0,0 100,100 A 48,48 0 0,1 100,4 Z"
+                                  fill="url(#yangGrad)" stroke="#D4AF37" stroke-width="1.2"/>
+                            <!-- Seed of Yin inside Yang -->
+                            <circle cx="100" cy="52" r="13" fill="#12141A" stroke="#D4AF37" stroke-width="0.8"/>
+                        </g>
+
+                        <!-- YIN HALF (Right / Bottom curve - Dark Obsidian) -->
+                        <g id="svg-yin-group" class="yinyang-half yin-path"
+                           onmouseenter="setBalanceHover('yin')"
+                           onmouseleave="setBalanceHover('none')"
+                           onclick="switchRealm('yin')"
+                           role="button"
+                           tabindex="0"
+                           aria-label="Enter the Shadow Realm: Chronicles of Offenses and Accountability">
+                            <path d="M 100,4 A 96,96 0 0,1 100,196 A 48,48 0 0,1 100,100 A 48,48 0 0,0 100,4 Z"
+                                  fill="url(#yinGrad)" stroke="#383D4A" stroke-width="1.2"/>
+                            <!-- Seed of Yang inside Yin -->
+                            <circle cx="100" cy="148" r="13" fill="#FAF6EB" stroke="#B93838" stroke-width="0.8"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <!-- Right Prompt (Yin - Shadow Realm) -->
+                <div id="prompt-yin" onclick="switchRealm('yin')" class="cursor-pointer md:w-64 text-center md:text-left transition-all duration-500 opacity-85 hover:opacity-100 order-3 p-4 rounded-2xl border border-transparent hover:border-red-500/30">
+                    <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-red-500/15 text-red-400 text-[11px] font-semibold uppercase tracking-widest mb-1.5">
+                        <span>Yin · <span id="portal-yin-count">12</span> Chronicles</span>
+                    </div>
+                    <h2 class="font-display text-lg sm:text-xl font-semibold mb-1">Chronicles of Offenses</h2>
+                    <p class="text-xs sm:text-sm opacity-80 leading-relaxed">
+                        Historical atrocities, systemic oppression, orchestrators, beneficiaries, and international justice.
+                    </p>
+                    <span class="inline-flex items-center gap-1 mt-3 text-xs font-semibold text-red-400">
+                        Enter Shadow &rarr;
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- Dynamic Hover Banner -->
+            <div class="mt-8 h-8 flex items-center justify-center">
+                <p id="hover-status-text" class="font-serif italic text-base sm:text-lg tracking-wide opacity-85 transition-all duration-300">
+                    Hover or tap either half of the symbol to begin
+                </p>
+            </div>
+
+            <!-- Community Agora Quick Entry Banner -->
+            <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+                <button onclick="switchRealm('agora')" class="px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/15 border border-white/15 text-xs sm:text-sm font-medium backdrop-blur-md transition flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span>Community Agora & Ledger Proposals (<span id="portal-agora-count">0</span>) &rarr;</span>
+                </button>
+                <button onclick="openCharterModal()" class="px-5 py-2.5 rounded-full bg-white/5 hover:bg-white/15 border border-white/15 text-xs sm:text-sm font-medium backdrop-blur-md transition flex items-center gap-2">
+                    <span>⚖ Methodology & Charter</span>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- 2. THE HEAVENLY SIDE (YANG — BUILDERS OF HARMONY & GLOBAL GOOD)       -->
+    <!-- ===================================================================== -->
+    <section id="view-yang" class="view-section view-hidden flex-1 pt-24 pb-20 px-4 sm:px-8">
+        <div class="max-w-7xl mx-auto">
+            <!-- Hero Header -->
+            <div class="rounded-3xl bg-gradient-to-br from-white via-[#FDFBF7] to-[#F3ECE0] border border-yang-border p-6 sm:p-10 mb-8 shadow-sm relative overflow-hidden">
+                <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-amber-400/10 blur-2xl pointer-events-none"></div>
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 relative z-10">
+                    <div class="max-w-3xl">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/25 text-yang-gold text-xs font-semibold uppercase tracking-wider mb-3">
+                            <span>☀ Yang Realm · Elevating the Common Good</span>
+                        </div>
+                        <h1 class="font-display text-3xl sm:text-5xl font-bold text-yang-ink tracking-tight mb-3">
+                            Builders of Peace, Harmony & Global Flourishing
+                        </h1>
+                        <p class="font-serif text-lg sm:text-xl text-yang-muted leading-relaxed">
+                            Celebrating the nations, coalitions, scientists, and visionaries whose courage, treaties, and collective action healed ecosystems, eradicated plagues, and expanded human dignity.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-3 shrink-0">
+                        <div class="px-4 py-3 rounded-2xl bg-white/80 border border-yang-border text-center">
+                            <span class="block font-display text-2xl font-bold text-yang-gold" id="yang-count-stat">0</span>
+                            <span class="text-xs text-yang-muted uppercase tracking-wider">Chronicles</span>
+                        </div>
+                        <div class="px-4 py-3 rounded-2xl bg-white/80 border border-yang-border text-center">
+                            <span class="block font-display text-2xl font-bold text-yang-sage" id="yang-regions-stat">0</span>
+                            <span class="text-xs text-yang-muted uppercase tracking-wider">Regions</span>
+                        </div>
+                        <button onclick="switchRealm('yin')" class="px-4 py-3 rounded-2xl bg-yang-ink text-white hover:bg-neutral-800 transition text-xs sm:text-sm font-medium flex items-center gap-2 shadow-sm">
+                            <span>Contrast with Shadow Realm</span>
+                            <span>&rarr;</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Search, Region & Category Filter Controls -->
+            <div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 mb-8">
+                <!-- Category Pills -->
+                <div id="yang-categories" class="flex flex-wrap items-center gap-2">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Region Select + Search Input -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
+                    <select id="yang-region" onchange="renderCards('yang')" aria-label="Filter Yang by Region"
+                            class="px-4 py-2.5 rounded-full bg-white border border-yang-border text-xs sm:text-sm text-yang-ink focus:outline-none focus:border-yang-gold shadow-sm">
+                        <option value="All">All Regions</option>
+                    </select>
+                    <div class="relative w-full sm:w-72">
+                        <svg class="w-4 h-4 text-yang-muted absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                        <input type="text" id="yang-search" oninput="renderCards('yang')" placeholder="Search builders, treaties, impact..."
+                               class="w-full pl-10 pr-4 py-2.5 rounded-full bg-white border border-yang-border text-sm text-yang-ink placeholder-yang-muted/70 focus:outline-none focus:border-yang-gold shadow-sm">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Yang Cards Grid -->
+            <div id="yang-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Cards rendered dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. THE HELLISH SIDE (YIN — CHRONICLES OF OFFENSES & ACCOUNTABILITY)   -->
+    <!-- ===================================================================== -->
+    <section id="view-yin" class="view-section view-hidden flex-1 pt-24 pb-20 px-4 sm:px-8">
+        <div class="max-w-7xl mx-auto">
+            <!-- Sober Editorial Hero Header -->
+            <div class="rounded-3xl bg-gradient-to-br from-[#16181F] via-[#121318] to-[#0D0E12] border border-yin-border p-6 sm:p-10 mb-8 shadow-xl relative overflow-hidden">
+                <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-red-900/15 blur-2xl pointer-events-none"></div>
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 relative z-10">
+                    <div class="max-w-3xl">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/10 border border-red-500/25 text-red-400 text-xs font-semibold uppercase tracking-wider mb-3">
+                            <span>☾ Yin Realm · Historical Truth & Accountability</span>
+                        </div>
+                        <h1 class="font-display text-3xl sm:text-5xl font-bold text-yin-ink tracking-tight mb-3">
+                            Chronicles of Atrocities, Orchestrators & Justice
+                        </h1>
+                        <p class="font-serif text-lg sm:text-xl text-yin-muted leading-relaxed">
+                            A sober historical ledger documenting systemic human rights offenses, the regimes or corporate actors who orchestrated and profited from them, and the pursuit of international accountability.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-3 shrink-0">
+                        <div class="px-4 py-3 rounded-2xl bg-white/5 border border-yin-border text-center">
+                            <span class="block font-display text-2xl font-bold text-red-400" id="yin-count-stat">0</span>
+                            <span class="text-xs text-yin-muted uppercase tracking-wider">Records</span>
+                        </div>
+                        <div class="px-4 py-3 rounded-2xl bg-white/5 border border-yin-border text-center">
+                            <span class="block font-display text-2xl font-bold text-amber-400" id="yin-regions-stat">0</span>
+                            <span class="text-xs text-yin-muted uppercase tracking-wider">Regions</span>
+                        </div>
+                        <button onclick="switchRealm('yang')" class="px-4 py-3 rounded-2xl bg-[#FAF8F5] text-[#1F2421] hover:bg-amber-50 transition text-xs sm:text-sm font-medium flex items-center gap-2 shadow-sm">
+                            <span>&larr;</span>
+                            <span>Return to Heavenly Realm</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Search, Region & Category Filter Controls -->
+            <div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 mb-8">
+                <!-- Category Pills -->
+                <div id="yin-categories" class="flex flex-wrap items-center gap-2">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Region Select + Search Input -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
+                    <select id="yin-region" onchange="renderCards('yin')" aria-label="Filter Yin by Region"
+                            class="px-4 py-2.5 rounded-full bg-yin-card border border-yin-border text-xs sm:text-sm text-yin-ink focus:outline-none focus:border-red-400">
+                        <option value="All">All Regions</option>
+                    </select>
+                    <div class="relative w-full sm:w-72">
+                        <svg class="w-4 h-4 text-yin-muted absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                        <input type="text" id="yin-search" oninput="renderCards('yin')" placeholder="Search offenses, regimes, tribunals..."
+                               class="w-full pl-10 pr-4 py-2.5 rounded-full bg-yin-card border border-yin-border text-sm text-yin-ink placeholder-yin-muted/70 focus:outline-none focus:border-red-400">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Yin Cards Grid -->
+            <div id="yin-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Cards rendered dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. COMMUNITY AGORA & LEDGER PROPOSALS (MESSAGE BOARD)                 -->
+    <!-- ===================================================================== -->
+    <section id="view-agora" class="view-section view-hidden flex-1 pt-24 pb-20 px-4 sm:px-8">
+        <div class="max-w-7xl mx-auto">
+            <!-- Agora Header -->
+            <div class="rounded-3xl bg-gradient-to-br from-[#191C24] via-[#13151B] to-[#0E1015] border border-white/15 p-6 sm:p-10 mb-8 shadow-xl relative overflow-hidden">
+                <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-emerald-500/10 blur-2xl pointer-events-none"></div>
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 relative z-10">
+                    <div class="max-w-3xl">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-300 text-xs font-semibold uppercase tracking-wider mb-3">
+                            <span>☯ Public Agora · Dialogue & Chronicle Suggestions</span>
+                        </div>
+                        <h1 class="font-display text-3xl sm:text-5xl font-bold text-[#F4F2ED] tracking-tight mb-3">
+                            Community Agora & Ledger Proposals
+                        </h1>
+                        <p class="font-serif text-lg sm:text-xl text-gray-300 leading-relaxed">
+                            Share reflections on human history, discuss existing entries, or propose new documented additions for either the Heavenly (Yang) or Shadow (Yin) ledger with credible references.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-3 shrink-0">
+                        <div class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 text-center">
+                            <span class="block font-display text-2xl font-bold text-emerald-300" id="agora-posts-stat">0</span>
+                            <span class="text-xs text-gray-400 uppercase tracking-wider">Messages</span>
+                        </div>
+                        <div class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 text-center">
+                            <span class="block font-display text-2xl font-bold text-amber-300" id="agora-proposals-stat">0</span>
+                            <span class="text-xs text-gray-400 uppercase tracking-wider">Proposals</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Two-Column Layout: Post Composer (Left) + Live Feed (Right) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Composer Card -->
+                <div class="lg:col-span-5 rounded-3xl bg-[#151820] border border-white/15 p-6 sm:p-7 shadow-xl">
+                    <h2 class="font-display text-xl font-bold text-white mb-1">Post to the Agora</h2>
+                    <p class="text-xs text-gray-400 mb-5">Exchange thoughts or propose a documented entry for the dual ledger.</p>
+
+                    <form id="agora-form" onsubmit="handleAgoraSubmit(event)" class="space-y-4">
+                        <!-- Post Type Selector -->
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1.5">Contribution Type</label>
+                            <div class="grid grid-cols-3 gap-2">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="postType" value="discussion" checked class="peer sr-only" onchange="toggleProposalFields()">
+                                    <div class="p-2.5 rounded-xl border border-white/15 bg-white/5 peer-checked:border-emerald-400 peer-checked:bg-emerald-500/15 text-center transition">
+                                        <span class="block text-xs font-semibold text-emerald-300">💬 Reflection</span>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="postType" value="proposal-yang" class="peer sr-only" onchange="toggleProposalFields()">
+                                    <div class="p-2.5 rounded-xl border border-white/15 bg-white/5 peer-checked:border-amber-400 peer-checked:bg-amber-500/15 text-center transition">
+                                        <span class="block text-xs font-semibold text-amber-300">☀ + Yang</span>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="postType" value="proposal-yin" class="peer sr-only" onchange="toggleProposalFields()">
+                                    <div class="p-2.5 rounded-xl border border-white/15 bg-white/5 peer-checked:border-red-400 peer-checked:bg-red-500/15 text-center transition">
+                                        <span class="block text-xs font-semibold text-red-400">☾ + Yin</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Your Name / Handle</label>
+                                <input type="text" id="agora-author" maxlength="48" placeholder="e.g., Marcon"
+                                       class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-white/15 text-sm text-white focus:outline-none focus:border-emerald-400">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Topic / Proposed Title *</label>
+                                <input type="text" id="agora-topic" required maxlength="120" placeholder="e.g., The Oslo Accords / Reflection"
+                                       class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-white/15 text-sm text-white focus:outline-none focus:border-emerald-400">
+                            </div>
+                        </div>
+
+                        <!-- Conditional Proposal Metadata Fields -->
+                        <div id="agora-proposal-fields" class="hidden space-y-3 p-4 rounded-2xl bg-white/[0.03] border border-white/10">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-[11px] font-semibold uppercase tracking-wider text-gray-400 mb-1">Era / Timeline</label>
+                                    <input type="text" id="agora-era" placeholder="e.g., 1990 – Present"
+                                           class="w-full px-3 py-2 rounded-xl bg-black/40 border border-white/15 text-xs text-white focus:outline-none focus:border-amber-400">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-semibold uppercase tracking-wider text-gray-400 mb-1">Region</label>
+                                    <select id="agora-region" class="w-full px-3 py-2 rounded-xl bg-[#101218] border border-white/15 text-xs text-white focus:outline-none focus:border-amber-400">
+                                        <option value="Global">Global</option>
+                                        <option value="Africa">Africa</option>
+                                        <option value="Americas">Americas</option>
+                                        <option value="Asia-Pacific">Asia-Pacific</option>
+                                        <option value="Europe">Europe</option>
+                                        <option value="Middle East">Middle East</option>
+                                        <option value="Antarctica">Antarctica</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <label id="agora-actors-label" class="block text-[11px] font-semibold uppercase tracking-wider text-gray-400 mb-1">Architects / Orchestrators</label>
+                                <input type="text" id="agora-actors" placeholder="Key nations, leaders, organizations, or companies"
+                                       class="w-full px-3 py-2 rounded-xl bg-black/40 border border-white/15 text-xs text-white focus:outline-none focus:border-amber-400">
+                            </div>
+                            <div>
+                                <label id="agora-beneficiaries-label" class="block text-[11px] font-semibold uppercase tracking-wider text-gray-400 mb-1">Enablers / Beneficiaries</label>
+                                <input type="text" id="agora-beneficiaries" placeholder="Supporting coalitions, institutions, or primary beneficiaries"
+                                       class="w-full px-3 py-2 rounded-xl bg-black/40 border border-white/15 text-xs text-white focus:outline-none focus:border-amber-400">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold uppercase tracking-wider text-gray-400 mb-1">Source / Reference URL</label>
+                                <input type="url" id="agora-url" placeholder="https://..."
+                                       class="w-full px-3 py-2 rounded-xl bg-black/40 border border-white/15 text-xs text-white focus:outline-none focus:border-amber-400">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label id="agora-message-label" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Message / Summary & Impact *</label>
+                            <textarea id="agora-message" rows="4" required maxlength="1200" placeholder="Share your thoughts, historical context, or documented outcome..."
+                                      class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-white/15 text-sm text-white focus:outline-none focus:border-emerald-400"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-3 rounded-xl text-sm font-semibold bg-emerald-500 text-black hover:bg-emerald-400 transition shadow-lg">
+                            Publish to Community Agora
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Live Discussion & Proposals Feed -->
+                <div class="lg:col-span-7 space-y-5">
+                    <!-- Filter Pills -->
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex flex-wrap items-center gap-2" id="agora-filters">
+                            <button onclick="setAgoraFilter('all')" id="agora-filter-all" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-black transition">All Posts</button>
+                            <button onclick="setAgoraFilter('discussion')" id="agora-filter-discussion" class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/10 text-gray-300 hover:bg-white/20 transition">💬 Reflections</button>
+                            <button onclick="setAgoraFilter('proposal-yang')" id="agora-filter-proposal-yang" class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/10 text-amber-300 hover:bg-white/20 transition">☀ Yang Proposals</button>
+                            <button onclick="setAgoraFilter('proposal-yin')" id="agora-filter-proposal-yin" class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/10 text-red-300 hover:bg-white/20 transition">☾ Yin Proposals</button>
+                        </div>
+                        <span id="agora-sync-badge" class="text-[11px] text-emerald-300/80 flex items-center gap-1.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                            <span>Shared Community Board</span>
+                        </span>
+                    </div>
+
+                    <!-- Feed Container -->
+                    <div id="agora-feed" class="space-y-4">
+                        <!-- Rendered dynamically -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- FOOTER WITH DATA RESET & ATTRIBUTION                                  -->
+    <!-- ===================================================================== -->
+    <footer class="mt-auto py-6 px-4 sm:px-8 border-t border-current/10 text-xs opacity-75">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="font-serif italic text-sm">
+                “Harmony is not the absence of shadow, but the wisdom to cultivate the light.”
+            </p>
+            <div class="flex flex-wrap items-center gap-4">
+                <button onclick="openCharterModal()" class="underline hover:opacity-100">Methodology & Charter</button>
+                <button onclick="switchRealm('agora')" class="underline hover:opacity-100">Community Agora</button>
+                <button onclick="openAddModal()" class="underline hover:opacity-100">Contribute Entry</button>
+                <button onclick="promptResetData()" class="underline hover:opacity-100">Reset Default Ledger</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- MODALS & TOAST NOTIFICATIONS                                          -->
+    <!-- ===================================================================== -->
+    <!-- Inspect Detail Modal -->
+    <div id="detail-modal" onclick="if(event.target===this) closeDetailModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+        <div id="detail-modal-card" class="w-full max-w-2xl rounded-3xl p-6 sm:p-8 shadow-2xl border max-h-[90vh] overflow-y-auto transition-all">
+            <div class="flex items-start justify-between gap-4 mb-4">
+                <div class="flex flex-wrap items-center gap-2">
+                    <span id="modal-badge" class="inline-block px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider">Category</span>
+                    <span id="modal-region-badge" class="inline-block px-3 py-1 rounded-full text-xs font-medium border border-current/20">Region</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button id="modal-share-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border border-current/20 hover:bg-current/10 transition" title="Copy Direct Deep-Link">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/>
+                        </svg>
+                        <span>Share Chronicle</span>
+                    </button>
+                    <button onclick="closeDetailModal()" aria-label="Close modal" class="p-2 rounded-full hover:bg-current/10 transition">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <h2 id="modal-title" class="font-display text-2xl sm:text-3xl font-bold mb-1">Title</h2>
+            <p id="modal-era" class="text-xs opacity-75 mb-5">Era</p>
+            <div class="space-y-4 text-sm leading-relaxed">
+                <div class="p-4 rounded-2xl border border-current/10 bg-current/[0.03]">
+                    <span id="modal-actors-label" class="block text-[11px] font-semibold uppercase tracking-wider opacity-70 mb-1">Architects & Builders</span>
+                    <p id="modal-actors" class="font-medium"></p>
+                </div>
+                <div class="p-4 rounded-2xl border border-current/10 bg-current/[0.03]">
+                    <span id="modal-beneficiaries-label" class="block text-[11px] font-semibold uppercase tracking-wider opacity-70 mb-1">Enablers & Coalitions</span>
+                    <p id="modal-beneficiaries" class="font-medium"></p>
+                </div>
+                <div>
+                    <span id="modal-summary-label" class="block text-[11px] font-semibold uppercase tracking-wider opacity-70 mb-1">Historical Context & Action</span>
+                    <p id="modal-summary" class="opacity-90"></p>
+                </div>
+                <div>
+                    <span id="modal-outcome-label" class="block text-[11px] font-semibold uppercase tracking-wider opacity-70 mb-1">Measurable Positive Impact & Legacy</span>
+                    <p id="modal-outcome" class="opacity-90"></p>
+                </div>
+                <div class="pt-3 border-t border-current/10">
+                    <span class="block text-[11px] font-semibold uppercase tracking-wider opacity-70 mb-2">Verified Sources & Archives</span>
+                    <div id="modal-links" class="flex flex-wrap gap-2"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Record Modal -->
+    <div id="add-modal" onclick="if(event.target===this) closeAddModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+        <div class="w-full max-w-xl rounded-3xl bg-[#151820] text-[#F4F2ED] border border-white/15 p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto">
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="font-display text-2xl font-bold">Contribute to the Ledger</h2>
+                <button onclick="closeAddModal()" aria-label="Close modal" class="p-2 rounded-full hover:bg-white/10 transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+            <form id="add-record-form" onsubmit="handleAddSubmit(event)" class="space-y-4">
+                <div class="grid grid-cols-2 gap-3">
+                    <label class="cursor-pointer">
+                        <input type="radio" name="realm" value="yang" checked class="peer sr-only" onchange="updateFormCategories()">
+                        <div class="p-3 rounded-2xl border border-white/15 bg-white/5 peer-checked:border-amber-400 peer-checked:bg-amber-500/15 text-center transition">
+                            <span class="block text-sm font-semibold text-amber-300">☀ Yang (Heavenly)</span>
+                            <span class="text-[11px] text-gray-400">Peace, Healing & Flourishing</span>
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="realm" value="yin" class="peer sr-only" onchange="updateFormCategories()">
+                        <div class="p-3 rounded-2xl border border-white/15 bg-white/5 peer-checked:border-red-400 peer-checked:bg-red-500/15 text-center transition">
+                            <span class="block text-sm font-semibold text-red-400">☾ Yin (Shadow)</span>
+                            <span class="text-[11px] text-gray-400">Offenses & Accountability</span>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Title / Event *</label>
+                        <input type="text" id="input-title" required class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-white/15 text-sm text-white focus:outline-none focus:border-amber-400">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Era / Timeline *</label>
+                        <input type="text" id="input-era" required placeholder="e.g., 1998 – Present" class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-white/15 text-sm text-white focus:outline-none focus:border-amber-400">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Category *</label>
+                        <select id="input-category" class="w-full px-3.5 py-2.5 rounded-xl bg-[#101218] border border-white/15 text-sm text-white focus:outline-none focus:border-amber-400"></select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Region *</label>
+                        <select id="input-region" class="w-full px-3.5 py-2.5 rounded-xl bg-[#101218] border border-white/15 text-sm text-white focus:outline-none focus:border-amber-400">
+                            <option value="Global">Global</option>
+                            <option value="Africa">Africa</option>
+                            <option value="Americas">Americas</option>
+                            <option value="Asia-Pacific">Asia-Pacific</option>
+                            <option value="Europe">Europe</option>
+                            <option value="Middle East">Middle East</option>
+                            <option value="Antarctica">Antarctica</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label id="label-actors" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Architects & Builders *</label>
+                    <input type="text" id="input-actors" required class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-white/15 text-sm text-white focus:outline-none focus:border-amber-400">
+                </div>
+
+                <div>
+                    <label id="label-beneficiaries" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Enablers & Coalitions *</label>
+                    <input type="text" id="input-beneficiaries" required class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-white/15 text-sm text-white focus:outline-none focus:border-amber-400">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Historical Summary *</label>
+                    <textarea id="input-summary" rows="3" required class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-white/15 text-sm text-white focus:outline-none focus:border-amber-400"></textarea>
+                </div>
+
+                <div>
+                    <label id="label-outcome" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Measurable Positive Impact *</label>
+                    <textarea id="input-outcome" rows="2" required class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-white/15 text-sm text-white focus:outline-none focus:border-amber-400"></textarea>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Source Label</label>
+                        <input type="text" id="input-link-label" placeholder="e.g., UN Archive" class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-white/15 text-sm text-white focus:outline-none focus:border-amber-400">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Reference URL</label>
+                        <input type="url" id="input-link-url" placeholder="https://..." class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-white/15 text-sm text-white focus:outline-none focus:border-amber-400">
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full py-3 rounded-xl text-sm font-semibold bg-amber-500 text-black hover:bg-amber-400 transition shadow-lg">
+                    Save Entry to Ledger
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Confirm Reset Dialog -->
+    <div id="confirm-dialog" onclick="if(event.target===this) closeConfirmDialog()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+        <div class="w-full max-w-md rounded-3xl bg-[#151820] text-[#F4F2ED] border border-white/15 p-6 shadow-2xl">
+            <h3 class="font-display text-xl font-bold mb-2">Restore Default Chronicles?</h3>
+            <p class="text-sm text-gray-300 mb-6">This will reset your local ledger back to the original 24 curated Yang & Yin chronicles.</p>
+            <div class="flex items-center justify-end gap-3">
+                <button onclick="closeConfirmDialog()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-white/10 hover:bg-white/20 transition">Cancel</button>
+                <button onclick="executeResetData()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-red-600 text-white hover:bg-red-500 transition">Reset Ledger</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Editorial Charter & Methodology Modal -->
+    <div id="charter-modal" onclick="if(event.target===this) closeCharterModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+        <div class="w-full max-w-2xl rounded-3xl bg-[#151820] text-[#F4F2ED] border border-white/15 p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto">
+            <div class="flex items-start justify-between gap-4 mb-4">
+                <div>
+                    <span class="inline-block px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-amber-500/15 text-amber-300 border border-amber-500/30 mb-2">
+                        ☯ Editorial Standards & PWA Guide
+                    </span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold">The Dual Ledger Charter</h2>
+                </div>
+                <button onclick="closeCharterModal()" aria-label="Close charter modal" class="p-2 rounded-full hover:bg-white/10 transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="space-y-4 text-sm text-gray-300 leading-relaxed">
+                <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+                    <h3 class="font-semibold text-white mb-1">1. Why Dual Accountability & Celebration?</h3>
+                    <p>Public discourse often documents atrocities in isolation or celebrates progress without context. Inspired by Taoist balance, this archive pairs verifiable records of systemic harm with documented triumphs of peacebuilding, science, and solidarity.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+                    <h3 class="font-semibold text-white mb-1">2. Evidentiary Standards</h3>
+                    <p>Every chronicle identifies primary architects/orchestrators, enabling institutions or beneficiaries, measurable human impact, and links to recognized international archives (UN, WHO, ICJ, ICTY, Nobel Foundation, and peer-reviewed historical databases).</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+                    <h3 class="font-semibold text-white mb-1">3. Install as a Mobile or Desktop App (PWA)</h3>
+                    <p>Once hosted online, visitors can tap <strong>Share &rarr; Add to Home Screen</strong> on iOS Safari or <strong>Install App</strong> in Chrome/Edge to launch <em>The Tao of Humanity</em> full-screen with its Yin-Yang emblem.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Banner -->
+    <div id="toast-banner" class="fixed bottom-6 right-6 z-50 px-5 py-3 rounded-full bg-[#181B24] text-white border border-white/15 shadow-2xl text-xs sm:text-sm font-medium transition-all duration-300 translate-y-20 opacity-0 pointer-events-none">
+        <span id="toast-message">Notification</span>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- APPLICATION LOGIC, CURATED DATASET & CLOUD AGORA                      -->
+    <!-- ===================================================================== -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, onSnapshot, doc, updateDoc, increment } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Initialize Cloud Backend for the Shared Community Agora Message Board
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'tao-of-humanity-default';
+
+        async function initCloudAgora() {
+            try {
+                if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+                    const firebaseConfig = JSON.parse(__firebase_config);
+                    const app = initializeApp(firebaseConfig);
+                    db = getFirestore(app);
+                    auth = getAuth(app);
+
+                    if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                        await signInWithCustomToken(auth, __initial_auth_token);
+                    } else {
+                        await signInAnonymously(auth);
+                    }
+
+                    onAuthStateChanged(auth, (user) => {
+                        currentUser = user;
+                        if (user) {
+                            subscribeToAgoraFeed();
+                        }
+                    });
+                } else if (typeof window.renderAgoraFeed === 'function') {
+                    window.renderAgoraFeed();
+                }
+            } catch (err) {
+                console.warn('Cloud Agora fallback to seeded community board:', err);
+                if (typeof window.renderAgoraFeed === 'function') {
+                    window.renderAgoraFeed();
+                }
+            }
+        }
+
+        function subscribeToAgoraFeed() {
+            if (!db || !currentUser) return;
+            const postsCol = collection(db, 'artifacts', appId, 'public', 'data', 'agora_posts');
+            onSnapshot(postsCol, (snapshot) => {
+                const cloudPosts = [];
+                snapshot.forEach((docSnap) => {
+                    cloudPosts.push({ id: docSnap.id, ...docSnap.data() });
+                });
+                cloudPosts.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+                window.agoraCloudPosts = cloudPosts;
+                if (typeof window.renderAgoraFeed === 'function') {
+                    window.renderAgoraFeed();
+                }
+            }, (error) => {
+                console.warn('Agora listener notice:', error);
+                if (typeof window.renderAgoraFeed === 'function') {
+                    window.renderAgoraFeed();
+                }
+            });
+        }
+
+        window.submitAgoraCloudPost = async function(postObj) {
+            if (!db || !currentUser) {
+                window.agoraLocalPosts.unshift({ id: 'local-' + Date.now(), ...postObj });
+                if (typeof window.renderAgoraFeed === 'function') window.renderAgoraFeed();
+                return true;
+            }
+            const postsCol = collection(db, 'artifacts', appId, 'public', 'data', 'agora_posts');
+            await addDoc(postsCol, postObj);
+            return true;
+        };
+
+        window.endorseAgoraCloudPost = async function(postId) {
+            if (!db || !currentUser || String(postId).startsWith('seed-') || String(postId).startsWith('local-')) {
+                const target = [...(window.agoraCloudPosts || []), ...(window.agoraLocalPosts || []), ...(window.SEED_AGORA_POSTS || [])].find(p => p.id === postId);
+                if (target) target.endorsements = (target.endorsements || 0) + 1;
+                if (typeof window.renderAgoraFeed === 'function') window.renderAgoraFeed();
+                return;
+            }
+            const postRef = doc(db, 'artifacts', appId, 'public', 'data', 'agora_posts', postId);
+            await updateDoc(postRef, {
+                endorsements: increment(1)
+            });
+        };
+
+        window.addEventListener('DOMContentLoaded', () => {
+            initCloudAgora();
+        });
+    </script>
+
+    <script>
+        /**
+         * Curated Historical Dataset (24 Structured Chronicles):
+         * - Yang (12): Transformative peace treaties, medical eradications, humanitarian & environmental stewardship.
+         * - Yin (12): Documented atrocities, colonial/corporate exploitation, orchestrators/beneficiaries, and tribunals.
+         */
+        const STORAGE_KEY = 'tao_humanity_records_v2';
+
+        const DEFAULT_DATA = {
+            yang: [
+                {
+                    id: 'yang-1',
+                    title: 'Global Smallpox Eradication Program',
+                    era: '1967 – 1980',
+                    region: 'Global',
+                    category: 'Health & Science',
+                    actors: 'D.A. Henderson (USA), Viktor Zhdanov (USSR), WHO & tens of thousands of field vaccinators',
+                    beneficiaries: '190+ UN Member States, global public health networks & all future generations',
+                    summary: 'At the height of the Cold War, rival superpowers and nations worldwide united in a coordinated surveillance-and-containment vaccination campaign to eliminate variola virus across every continent.',
+                    outcome: 'Humanity completely eradicated smallpox—a plague that killed an estimated 300 million people in the 20th century—saving roughly 5 million lives every single year since 1980.',
+                    links: [
+                        { label: 'WHO Smallpox Archive', url: 'https://www.who.int/health-topics/smallpox' },
+                        { label: 'Wikipedia: Smallpox Eradication', url: 'https://en.wikipedia.org/wiki/Smallpox_eradication' }
+                    ]
+                },
+                {
+                    id: 'yang-2',
+                    title: 'The Montreal Protocol on Ozone Protection',
+                    era: '1987 – Present',
+                    region: 'Global',
+                    category: 'Environment & Commons',
+                    actors: 'Mostafa Tolba (UNEP), Mario Molina, F. Sherwood Rowland, Paul Crutzen & 198 Signatory Nations',
+                    beneficiaries: 'Universal UN ratification, Multilateral Fund & global atmospheric science coalitions',
+                    summary: 'After atmospheric chemists discovered that CFCs were destroying Earth’s stratospheric ozone shield, every nation on Earth ratified a binding treaty to phase out ozone-depleting substances.',
+                    outcome: 'Widely recognized as the most successful environmental treaty in history: 99% of ozone-depleting substances have been phased out, preventing millions of skin cancer and cataract cases.',
+                    links: [
+                        { label: 'UN Environment Programme', url: 'https://www.unep.org/ozonaction/who-we-are/about-montreal-protocol' },
+                        { label: 'Wikipedia: Montreal Protocol', url: 'https://en.wikipedia.org/wiki/Montreal_Protocol' }
+                    ]
+                },
+                {
+                    id: 'yang-3',
+                    title: 'The Marshall Plan (European Recovery Program)',
+                    era: '1948 – 1951',
+                    region: 'Europe',
+                    category: 'Diplomacy & Aid',
+                    actors: 'George C. Marshall, European Economic Cooperation teams & national reconstruction ministries',
+                    beneficiaries: '16 Western European nations, industrial workers & post-war democratic institutions',
+                    summary: 'Following the devastation of World War II, over $13 billion (equivalent to >$150 billion today) in economic and technical assistance was deployed to rebuild shattered infrastructure, modernize industry, and remove trade barriers.',
+                    outcome: 'Sparked rapid economic recovery, averted post-war famine, fostered European economic integration, and laid the peaceful foundation for the European Union.',
+                    links: [
+                        { label: 'Nobel Peace Prize 1953: G. Marshall', url: 'https://www.nobelprize.org/prizes/peace/1953/marshall/biographical/' },
+                        { label: 'Britannica: Marshall Plan', url: 'https://www.britannica.com/event/Marshall-Plan' }
+                    ]
+                },
+                {
+                    id: 'yang-4',
+                    title: 'The Green Revolution & High-Yield Wheat',
+                    era: '1944 – 1970s',
+                    region: 'Asia-Pacific',
+                    category: 'Food Security & Science',
+                    actors: 'Dr. Norman Borlaug, CIMMYT agronomists & Indian/Mexican agricultural scientists',
+                    beneficiaries: 'Rockefeller & Ford Foundations, rural farming communities across South Asia & Latin America',
+                    summary: 'Through painstaking cross-breeding in Mexico and field deployment in India and Pakistan, Borlaug developed semi-dwarf, disease-resistant wheat varieties paired with modern irrigation and crop management.',
+                    outcome: 'Doubled and tripled grain harvests in famine-threatened regions during the 1960s, credited with saving over one billion people from starvation and earning the 1970 Nobel Peace Prize.',
+                    links: [
+                        { label: 'Nobel Peace Prize 1970', url: 'https://www.nobelprize.org/prizes/peace/1970/borlaug/biographical/' },
+                        { label: 'World Food Prize Foundation', url: 'https://www.worldfoodprize.org/en/dr_norman_e_borlaug/about_norman_borlaug/' }
+                    ]
+                },
+                {
+                    id: 'yang-5',
+                    title: 'The Antarctic Treaty System',
+                    era: '1959 – Present',
+                    region: 'Antarctica',
+                    category: 'Diplomacy & Peace',
+                    actors: '12 Original Signatories (USA, USSR, UK, Argentina, Chile, Japan, Norway, et al.) & 56 total parties',
+                    beneficiaries: 'International Geophysical Year scientists & global climate research community',
+                    summary: 'Signed during intense Cold War rivalry, the treaty dedicated an entire continent—nearly 10% of Earth’s landmass—exclusively to peaceful scientific inquiry, banning military bases, weapons testing, and nuclear waste.',
+                    outcome: 'Preserved Antarctica as a demilitarized international sanctuary for over six decades, enabling vital discoveries in climate science, glaciology, and atmospheric physics.',
+                    links: [
+                        { label: 'Secretariat of the Antarctic Treaty', url: 'https://www.ats.aq/e/antarctictreaty.html' },
+                        { label: 'Wikipedia: Antarctic Treaty', url: 'https://en.wikipedia.org/wiki/Antarctic_Treaty_System' }
+                    ]
+                },
+                {
+                    id: 'yang-6',
+                    title: 'Médecins Sans Frontières (Doctors Without Borders)',
+                    era: '1971 – Present',
+                    region: 'Global',
+                    category: 'Humanitarian Aid',
+                    actors: 'Bernard Kouchner, Max Récamier, French physicians & 65,000+ international medical staff',
+                    beneficiaries: 'Independent civil society donors & conflict-affected populations in 70+ countries',
+                    summary: 'Founded on the conviction that medical ethics supersede national borders, MSF delivers impartial emergency surgery, epidemic containment, and maternal care in war zones and disaster areas.',
+                    outcome: 'Provides millions of free medical consultations and emergency surgeries annually in crisis zones while bearing public witness to neglected humanitarian emergencies (1999 Nobel Peace Prize).',
+                    links: [
+                        { label: 'MSF International', url: 'https://www.msf.org/' },
+                        { label: 'Nobel Peace Prize 1999', url: 'https://www.nobelprize.org/prizes/peace/1999/msf/facts/' }
+                    ]
+                },
+                {
+                    id: 'yang-7',
+                    title: 'The Good Friday Agreement (Belfast Agreement)',
+                    era: '1998 – Present',
+                    region: 'Europe',
+                    category: 'Peace & Reconciliation',
+                    actors: 'John Hume, David Trimble, George Mitchell, Mo Mowlam & Governments of Ireland & the UK',
+                    beneficiaries: 'Civil society peace coalitions, Northern Ireland voters (71.1% referendum approval)',
+                    summary: 'Ending three decades of violent sectarian conflict ("The Troubles"), multiparty negotiations established democratic power-sharing, paramilitary decommissioning, human rights safeguards, and open cross-border cooperation.',
+                    outcome: 'Ended decades of armed conflict, saved thousands of lives, and transformed Northern Ireland into a peaceful society governed by democratic consent.',
+                    links: [
+                        { label: 'UN Peacemaker Archive', url: 'https://peacemaker.un.org/uk-ireland-good-friday98' },
+                        { label: 'Nobel Peace Prize 1998', url: 'https://www.nobelprize.org/prizes/peace/1998/summary/' }
+                    ]
+                },
+                {
+                    id: 'yang-8',
+                    title: 'Oral Rehydration Therapy (ORT) Breakthrough',
+                    era: '1968 – Present',
+                    region: 'Asia-Pacific',
+                    category: 'Health & Science',
+                    actors: 'Dr. Dilip Mahalanabis, Norbert Hirschhorn, David Nalin & icddr,b researchers in Dhaka/Kolkata',
+                    beneficiaries: 'WHO, UNICEF, community health workers & millions of families worldwide',
+                    summary: 'During the 1971 Bangladesh Liberation War refugee crisis, Dr. Mahalanabis proved that a simple, low-cost solution of clean water, glucose, and salts could rehydrate severe cholera patients without scarce IV fluids.',
+                    outcome: 'Hailed by The Lancet as "potentially the most important medical advance of the 20th century," ORT has saved an estimated 70+ million lives—predominantly children—from diarrheal dehydration.',
+                    links: [
+                        { label: 'WHO Diarrhoeal Disease & ORT', url: 'https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease' },
+                        { label: 'icddr,b Historical Breakthrough', url: 'https://www.icddrb.org/' }
+                    ]
+                },
+                {
+                    id: 'yang-9',
+                    title: 'The World Food Programme (WFP) Relief Network',
+                    era: '1961 – Present',
+                    region: 'Global',
+                    category: 'Humanitarian Aid',
+                    actors: 'UN & FAO founders, frontline humanitarian logisticians, aviators & local distribution partners',
+                    beneficiaries: 'Over 150 million food-insecure people annually across 120+ countries & territories',
+                    summary: 'Operating the world’s largest humanitarian logistics network, WFP delivers emergency food rations, school meals, and climate-resilience support to communities cut off by war, drought, and disaster.',
+                    outcome: 'Awarded the 2020 Nobel Peace Prize for preventing the use of hunger as a weapon of war and stabilizing communities on the brink of famine.',
+                    links: [
+                        { label: 'World Food Programme', url: 'https://www.wfp.org/' },
+                        { label: 'Nobel Peace Prize 2020', url: 'https://www.nobelprize.org/prizes/peace/2020/wfp/facts/' }
+                    ]
+                },
+                {
+                    id: 'yang-10',
+                    title: 'Grameen Bank & Microfinance Empowerment',
+                    era: '1976 – Present',
+                    region: 'Asia-Pacific',
+                    category: 'Economic Empowerment',
+                    actors: 'Prof. Muhammad Yunus & rural Bangladeshi solidarity lending circles',
+                    beneficiaries: 'Over 10 million borrowers (97% rural women) & global micro-entrepreneurship networks',
+                    summary: 'Challenging conventional banking that excluded the landless poor, Grameen Bank pioneered collateral-free micro-loans built on mutual trust, peer accountability, and community enterprise.',
+                    outcome: 'Enabled millions of impoverished women to launch small businesses, educate their children, and achieve household financial independence (2006 Nobel Peace Prize).',
+                    links: [
+                        { label: 'Nobel Peace Prize 2006', url: 'https://www.nobelprize.org/prizes/peace/2006/summary/' },
+                        { label: 'Grameen Bank Official', url: 'https://grameenbank.org.bd/' }
+                    ]
+                },
+                {
+                    id: 'yang-11',
+                    title: 'The Geneva Conventions & ICRC',
+                    era: '1863 / 1949',
+                    region: 'Global',
+                    category: 'International Law & Protection',
+                    actors: 'Henry Dunant, International Committee of the Red Cross (ICRC) & 196 Ratifying States',
+                    beneficiaries: 'Wounded soldiers, prisoners of war, medical personnel & civilians in armed conflicts',
+                    summary: 'Codified universal rules of international humanitarian law requiring the humane treatment of non-combatants, protection of hospitals, and neutral access to prisoners of war.',
+                    outcome: 'Universally ratified by every state on Earth, providing the legal and moral framework that protects millions of detainees and civilians during armed conflicts.',
+                    links: [
+                        { label: 'ICRC Geneva Conventions', url: 'https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries' },
+                        { label: 'UN Audiovisual Library of Law', url: 'https://legal.un.org/avl/ha/gc/gc.html' }
+                    ]
+                },
+                {
+                    id: 'yang-12',
+                    title: 'The Global Polio Eradication Initiative (GPEI)',
+                    era: '1988 – Present',
+                    region: 'Global',
+                    category: 'Health & Science',
+                    actors: 'Jonas Salk, Albert Sabin, Rotary International, WHO, UNICEF, CDC & 20 million volunteers',
+                    beneficiaries: 'Children across 200+ countries & global immunization systems',
+                    summary: 'Launched when polio paralyzed 350,000 children every year across 125 countries, GPEI mobilized one of the largest public-private health coalitions in history to vaccinate over 3 billion children.',
+                    outcome: 'Reduced global wild poliovirus cases by over 99.9%, saving more than 20 million people from lifelong paralysis.',
+                    links: [
+                        { label: 'Global Polio Eradication Initiative', url: 'https://polioeradication.org/' },
+                        { label: 'WHO Poliomyelitis Facts', url: 'https://www.who.int/health-topics/poliomyelitis' }
+                    ]
+                }
+            ],
+            yin: [
+                {
+                    id: 'yin-1',
+                    title: 'The Transatlantic Slave Trade & Middle Passage',
+                    era: '16th – 19th Century',
+                    region: 'Americas',
+                    category: 'Colonialism & Exploitation',
+                    actors: 'European colonial crowns (Portugal, Britain, Spain, France, Netherlands) & state-chartered monopolies',
+                    beneficiaries: 'Royal African Company, mercantile shipping syndicates, European port cities & plantation elites',
+                    summary: 'Over four centuries, an estimated 12.5 million African men, women, and children were abducted, trafficked across the Middle Passage in lethal conditions, and subjected to hereditary chattel slavery.',
+                    outcome: 'Generated immense generational wealth for colonial empires and plantation economies while devastating West and Central African societies. Abolished after sustained uprisings (e.g., Haitian Revolution) and abolitionist campaigns.',
+                    links: [
+                        { label: 'UNESCO Routes of Enslaved Peoples', url: 'https://www.unesco.org/en/routes-enslaved-peoples' },
+                        { label: 'SlaveVoyages Transatlantic Database', url: 'https://www.slavevoyages.org/' }
+                    ]
+                },
+                {
+                    id: 'yin-2',
+                    title: 'The Congo Free State Rubber Terror',
+                    era: '1885 – 1908',
+                    region: 'Africa',
+                    category: 'Colonial Atrocity',
+                    actors: 'King Leopold II of Belgium, Force Publique colonial militia & Anglo-Belgian India Rubber Company',
+                    beneficiaries: 'King Leopold II’s private fortune, Belgian royal monuments & European rubber industrialists',
+                    summary: 'Under King Leopold II’s personal rule, Congolese villagers were subjected to lethal forced rubber quotas, hostage-taking, village burnings, and systematic mutilation when quotas were not met.',
+                    outcome: 'Historians estimate up to 10 million Congolese died from violence, starvation, and disease. International exposure by E.D. Morel and Roger Casement forced Belgium to annex the territory in 1908.',
+                    links: [
+                        { label: 'Britannica: Congo Free State', url: 'https://www.britannica.com/place/Congo-Free-State' },
+                        { label: 'AfricaMuseum Historical Archive', url: 'https://www.africamuseum.be/en' }
+                    ]
+                },
+                {
+                    id: 'yin-3',
+                    title: 'The Opium Wars & Forced Narcotics Trade',
+                    era: '1839 – 1860',
+                    region: 'Asia-Pacific',
+                    category: 'War & Exploitation',
+                    actors: 'British Empire, French Empire, British East India Company & armed naval expeditions',
+                    beneficiaries: 'Jardine Matheson, Dent & Co., East India Company opium monopolies & colonial treaty ports',
+                    summary: 'When Qing Dynasty officials sought to halt the illegal importation of addictive opium into China, imperial powers waged two wars to force open Chinese ports, seize Hong Kong, and legalize the narcotics trade.',
+                    outcome: 'Triggered widespread addiction crisis, hollowed out Qing sovereignty through "Unequal Treaties," and extracted massive silver indemnities.',
+                    links: [
+                        { label: 'Britannica: Opium Wars', url: 'https://www.britannica.com/topic/Opium-Wars' },
+                        { label: 'MIT Visualizing Cultures: Opium', url: 'https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay01.html' }
+                    ]
+                },
+                {
+                    id: 'yin-4',
+                    title: 'The Holocaust (Shoah) & Industrial Genocide',
+                    era: '1933 – 1945',
+                    region: 'Europe',
+                    category: 'Genocide & Crimes Against Humanity',
+                    actors: 'Adolf Hitler, Heinrich Himmler, the Nazi German state apparatus, SS & collaborating regimes',
+                    beneficiaries: 'Nazi state treasury, looted asset networks & complicit industrial cartels utilizing slave labor (e.g., IG Farben)',
+                    summary: 'The systematic, industrialized state genocide of six million European Jews—two-thirds of Europe’s Jewish population—alongside millions of Romani people, Soviet POWs, disabled persons, and political dissidents.',
+                    outcome: 'Led to the Nuremberg Trials establishing individual criminal accountability under international law, the 1948 UN Genocide Convention, and the Universal Declaration of Human Rights.',
+                    links: [
+                        { label: 'U.S. Holocaust Memorial Museum', url: 'https://www.ushmm.org/' },
+                        { label: 'Yad Vashem Archive', url: 'https://www.yadvashem.org/' }
+                    ]
+                },
+                {
+                    id: 'yin-5',
+                    title: 'The Rwandan Genocide Against the Tutsi',
+                    era: 'April – July 1994',
+                    region: 'Africa',
+                    category: 'Genocide & Crimes Against Humanity',
+                    actors: 'Extremist Hutu Power leadership (Théoneste Bagosora, Interim Government) & Interahamwe militias',
+                    beneficiaries: 'RTLM hate radio broadcasters, extremist political factions & expropriators of victim property',
+                    summary: 'Over roughly 100 days, orchestrated militias and military units murdered approximately 800,000 Tutsi civilians and moderate Hutus while international peacekeeping forces failed to intervene.',
+                    outcome: 'The UN established the International Criminal Tribunal for Rwanda (ICTR), issuing landmark convictions for genocide and media incitement, alongside community Gacaca courts.',
+                    links: [
+                        { label: 'UN Outreach Programme on Rwanda', url: 'https://www.un.org/en/preventgenocide/rwanda/' },
+                        { label: 'UN IRMCT Tribunal Records', url: 'https://www.irmct.org/en/cases' }
+                    ]
+                },
+                {
+                    id: 'yin-6',
+                    title: 'The Cambodian Killing Fields (Khmer Rouge)',
+                    era: '1975 – 1979',
+                    region: 'Asia-Pacific',
+                    category: 'State Terror & Genocide',
+                    actors: 'Pol Pot (Saloth Sâr), Nuon Chea, Khieu Samphan, Ieng Sary & Communist Party of Kampuchea (Angkar)',
+                    beneficiaries: 'Khmer Rouge totalitarian leadership cadre & coercive agrarian state apparatus',
+                    summary: 'Seeking to impose an extreme agrarian utopia, the regime emptied cities, abolished medicine and schools, and subjected citizens to forced labor, starvation, torture at Tuol Sleng (S-21), and mass executions.',
+                    outcome: 'Approximately 1.5 to 2 million Cambodians (nearly a quarter of the population) perished. The UN-backed ECCC tribunal later convicted surviving senior leaders of genocide and crimes against humanity.',
+                    links: [
+                        { label: 'Extraordinary Chambers (ECCC)', url: 'https://www.eccc.gov.kh/en' },
+                        { label: 'Documentation Center of Cambodia', url: 'https://dccam.org/' }
+                    ]
+                },
+                {
+                    id: 'yin-7',
+                    title: 'The Bhopal Gas Disaster & Corporate Negligence',
+                    era: 'December 1984',
+                    region: 'Asia-Pacific',
+                    category: 'Corporate & Environmental Harm',
+                    actors: 'Union Carbide Corporation (UCC) & Union Carbide India Limited management',
+                    beneficiaries: 'Corporate cost-cutting directives that disabled refrigeration & safety scrubbers to boost margins',
+                    summary: 'Severe maintenance neglect and disabled safety systems at a pesticide plant in Bhopal, India triggered the catastrophic leak of over 40 tons of toxic methyl isocyanate gas into densely populated neighborhoods.',
+                    outcome: 'Exposed over 500,000 people to lethal gas, causing thousands of immediate deaths and tens of thousands of permanent disabilities and birth defects. Remains a landmark case in corporate environmental liability.',
+                    links: [
+                        { label: 'Amnesty International: Bhopal', url: 'https://www.amnesty.org/en/latest/news/2014/12/bhopal-30-years-struggle-justice/' },
+                        { label: 'Britannica: Bhopal Disaster', url: 'https://www.britannica.com/event/Bhopal-disaster' }
+                    ]
+                },
+                {
+                    id: 'yin-8',
+                    title: 'The Apartheid System in South Africa',
+                    era: '1948 – 1994',
+                    region: 'Africa',
+                    category: 'Systemic Oppression',
+                    actors: 'National Party governments (Hendrik Verwoerd, P.W. Botha) & South African security forces',
+                    beneficiaries: 'Minority-rule state monopolies, mining conglomerates & segregated land/labor beneficiaries',
+                    summary: 'Institutionalized racial segregation that stripped the Black majority of citizenship, forcibly relocated 3.5 million people into impoverished Bantustans, and violently suppressed anti-apartheid resistance.',
+                    outcome: 'Dismantled through decades of internal resistance (led by Nelson Mandela, Steve Biko, Desmond Tutu) and global sanctions, culminating in 1994 multiracial democracy and the Truth and Reconciliation Commission.',
+                    links: [
+                        { label: 'UN Anti-Apartheid Convention', url: 'https://legal.un.org/avl/ha/cspca/cspca.html' },
+                        { label: 'Apartheid Museum Archive', url: 'https://www.apartheidmuseum.org/' }
+                    ]
+                },
+                {
+                    id: 'yin-9',
+                    title: 'The Srebrenica Genocide',
+                    era: 'July 1995',
+                    region: 'Europe',
+                    category: 'War Crimes & Genocide',
+                    actors: 'Ratko Mladić, Radovan Karadžić & Army of Republika Srpska (VRS) command',
+                    beneficiaries: 'Ethno-nationalist territorial expansion forces during the Bosnian War',
+                    summary: 'Despite Srebrenica being declared a UN "safe area," VRS forces overran the enclave and systematically separated and executed more than 8,000 Bosniak Muslim men and boys while forcibly deporting women and children.',
+                    outcome: 'Ruled an act of genocide by both the International Criminal Tribunal for the former Yugoslavia (ICTY) and the International Court of Justice (ICJ), resulting in life sentences for Karadžić and Mladić.',
+                    links: [
+                        { label: 'UN ICTY Srebrenica Facts', url: 'https://www.icty.org/en/outreach/documentaries/srebrenica-genocide-no-room-for-denial' },
+                        { label: 'Srebrenica Memorial Center', url: 'https://srebrenicamemorial.org/en' }
+                    ]
+                },
+                {
+                    id: 'yin-10',
+                    title: 'Agent Orange Chemical Defoliation in Vietnam',
+                    era: '1961 – 1971',
+                    region: 'Asia-Pacific',
+                    category: 'War & Ecological Harm',
+                    actors: 'U.S. Military Command (Operation Ranch Hand) & chemical manufacturing contractors',
+                    beneficiaries: 'Defense chemical suppliers (Monsanto, Dow Chemical, et al.) & wartime military directives',
+                    summary: 'Over 20 million gallons of dioxin-contaminated tactical herbicides were sprayed across forests and croplands in Vietnam, Laos, and Cambodia to destroy forest cover and food supplies.',
+                    outcome: 'Devastated millions of acres of tropical forest and mangroves and exposed millions of Vietnamese civilians and allied veterans to severe cancers, neurological disorders, and generational birth defects.',
+                    links: [
+                        { label: 'Aspen Institute: Agent Orange', url: 'https://www.aspeninstitute.org/programs/agent-orange-in-vietnam-program/' },
+                        { label: 'Britannica: Agent Orange', url: 'https://www.britannica.com/science/Agent-Orange' }
+                    ]
+                },
+                {
+                    id: 'yin-11',
+                    title: 'Rohingya Clearance Operations in Myanmar',
+                    era: 'August 2017 – Present',
+                    region: 'Asia-Pacific',
+                    category: 'Crimes Against Humanity',
+                    actors: 'Myanmar Military (Tatmadaw) leadership under Min Aung Hlaing & state security forces',
+                    beneficiaries: 'Military junta consolidation of power & seizure of cleared agricultural lands in Rakhine State',
+                    summary: 'Coordinated military operations burned hundreds of Rohingya villages, carried out mass killings and sexual violence, and forced over 740,000 Rohingya civilians to flee into neighboring Bangladesh.',
+                    outcome: 'The UN Independent Fact-Finding Mission called for genocide prosecutions; active cases are underway at the International Court of Justice (ICJ) and International Criminal Court (ICC).',
+                    links: [
+                        { label: 'UN OHCHR Myanmar Fact-Finding Mission', url: 'https://www.ohchr.org/en/hr-bodies/hrc/myanmar-ffm/index' },
+                        { label: 'ICJ Case: The Gambia v. Myanmar', url: 'https://www.icj-cij.org/case/178' }
+                    ]
+                },
+                {
+                    id: 'yin-12',
+                    title: 'Conflict Diamonds & Illicit Arms Profiteering',
+                    era: '1990s – 2000s',
+                    region: 'Africa',
+                    category: 'Conflict Profiteering',
+                    actors: 'RUF (Sierra Leone), UNITA (Angola), Charles Taylor & transnational arms brokers (e.g., Viktor Bout)',
+                    beneficiaries: 'Warlord militias, illicit diamond smuggling cartels & unregulated international arms dealers',
+                    summary: 'Rough diamonds mined through forced labor in war zones across Sierra Leone, Angola, and Liberia were laundered into global jewelry markets to finance heavy weaponry and brutal civil wars.',
+                    outcome: 'Claimed hundreds of thousands of lives and displaced millions. Exposed by Global Witness and UN panels, leading to the 2003 Kimberley Process Certification Scheme and Special Court for Sierra Leone convictions.',
+                    links: [
+                        { label: 'UN General Assembly: Conflict Diamonds', url: 'https://www.un.org/en/ga/62/plenary/diamonds/bkg.shtml' },
+                        { label: 'Global Witness Archive', url: 'https://www.globalwitness.org/' }
+                    ]
+                }
+            ]
+        };
+
+        const CATEGORIES = {
+            yang: ['All', 'Health & Science', 'Environment & Commons', 'Diplomacy & Aid', 'Diplomacy & Peace', 'Humanitarian Aid', 'Peace & Reconciliation', 'Food Security & Science', 'Economic Empowerment', 'International Law & Protection'],
+            yin: ['All', 'Colonialism & Exploitation', 'Colonial Atrocity', 'War & Exploitation', 'Genocide & Crimes Against Humanity', 'State Terror & Genocide', 'Corporate & Environmental Harm', 'Systemic Oppression', 'War Crimes & Genocide', 'War & Ecological Harm', 'Crimes Against Humanity', 'Conflict Profiteering']
+        };
+
+        // Application State
+        let records = { yang: [], yin: [] };
+        let currentRealm = 'balance';
+        let selectedCategory = { yang: 'All', yin: 'All' };
+        let agoraFilter = 'all';
+        window.agoraCloudPosts = [];
+        window.agoraLocalPosts = [];
+
+        const SEED_AGORA_POSTS = [
+            {
+                id: 'seed-1',
+                type: 'proposal-yang',
+                author: 'Marcon (Founder)',
+                topic: 'The Oslo Accords & Middle East Peace Diplomacy',
+                era: '1993 – 1995',
+                region: 'Middle East',
+                actors: 'Yitzhak Rabin, Shimon Peres, Yasser Arafat, Johan Jørgen Holst & Norwegian back-channel mediators',
+                beneficiaries: '1994 Nobel Peace Prize laureates & international diplomatic peacebuilding frameworks',
+                url: 'https://www.nobelprize.org/prizes/peace/1994/summary/',
+                message: 'A landmark diplomatic breakthrough demonstrating that decades-long adversaries can recognize mutual legitimacy and negotiate peaceful frameworks.',
+                endorsements: 14,
+                createdAt: Date.now() - 3600000 * 5
+            },
+            {
+                id: 'seed-2',
+                type: 'proposal-yin',
+                author: 'Historical Researcher',
+                topic: 'The Bengal Famine of 1943 & Wartime Grain Policies',
+                era: '1943 – 1944',
+                region: 'Asia-Pacific',
+                actors: 'British wartime colonial administration & imperial procurement directives',
+                beneficiaries: 'Imperial wartime stockpiling & inflation-driven grain speculators',
+                url: 'https://www.britannica.com/event/Bengal-famine-of-1943',
+                message: 'Between 2 and 3 million people perished in Bengal due to wartime inflation, rice denial policies, and failure to declare famine relief.',
+                endorsements: 11,
+                createdAt: Date.now() - 3600000 * 12
+            },
+            {
+                id: 'seed-3',
+                type: 'discussion',
+                author: 'Elena V.',
+                topic: 'Balancing Accountability with Inspiration',
+                message: 'Seeing the Montreal Protocol and Smallpox Eradication right beside historical accountability records reminds us that collective human cooperation can solve existential threats when we choose wisdom.',
+                endorsements: 19,
+                createdAt: Date.now() - 3600000 * 24
+            }
+        ];
+        window.SEED_AGORA_POSTS = SEED_AGORA_POSTS;
+
+        // Update Landing Portal Counters
+        function updatePortalCounters() {
+            const yangCountEl = document.getElementById('portal-yang-count');
+            const yinCountEl = document.getElementById('portal-yin-count');
+            if (yangCountEl) yangCountEl.textContent = (records.yang || []).length;
+            if (yinCountEl) yinCountEl.textContent = (records.yin || []).length;
+        }
+
+        // Save records to localStorage
+        function saveRecords() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(records));
+            } catch (e) {
+                console.warn('Could not persist records to localStorage:', e);
+            }
+            updatePortalCounters();
+        }
+
+        // Interactive Landing Portal Hover Atmosphere
+        function setBalanceHover(side) {
+            if (currentRealm !== 'balance') return;
+            const body = document.body;
+            const statusText = document.getElementById('hover-status-text');
+            body.classList.remove('hover-yang', 'hover-yin');
+
+            if (side === 'yang') {
+                body.classList.add('hover-yang');
+                if (statusText) statusText.textContent = 'Enter the Heavenly Realm: Builders of Harmony & Global Good';
+            } else if (side === 'yin') {
+                body.classList.add('hover-yin');
+                if (statusText) statusText.textContent = 'Enter the Shadow Realm: Chronicles of Offenses & Accountability';
+            } else {
+                if (statusText) statusText.textContent = 'Hover or tap either half of the symbol to begin';
+            }
+        }
+
+        // Load data from localStorage or initialize defaults
+        function loadRecords() {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEY);
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    if (parsed.yang && parsed.yin) {
+                        records = parsed;
+                        updatePortalCounters();
+                        return;
+                    }
+                }
+            } catch (e) {
+                console.warn('Could not read localStorage, using default dataset.', e);
+            }
+            records = JSON.parse(JSON.stringify(DEFAULT_DATA));
+            updatePortalCounters();
+        }
+
+        // Switch Active Realm ('balance' | 'yang' | 'yin' | 'agora')
+        function switchRealm(realm, skipUrlSync = false) {
+            currentRealm = realm;
+            const body = document.body;
+            const emblem = document.getElementById('mini-emblem');
+
+            body.classList.remove('mode-balance', 'mode-yang', 'mode-yin', 'hover-yang', 'hover-yin');
+            if (realm === 'yang') {
+                body.classList.add('mode-yang');
+            } else if (realm === 'yin' || realm === 'agora') {
+                body.classList.add('mode-yin');
+            } else {
+                body.classList.add('mode-balance');
+            }
+
+            if (emblem) {
+                emblem.classList.remove('rot-balance', 'rot-yang', 'rot-yin');
+                emblem.classList.add(realm === 'yang' ? 'rot-yang' : realm === 'yin' ? 'rot-yin' : 'rot-balance');
+            }
+
+            ['balance', 'yang', 'yin', 'agora'].forEach(viewName => {
+                const section = document.getElementById(`view-${viewName}`);
+                if (!section) return;
+                if (viewName === realm) {
+                    section.classList.remove('view-hidden');
+                    section.classList.add('view-active');
+                } else {
+                    section.classList.remove('view-active');
+                    section.classList.add('view-hidden');
+                }
+            });
+
+            updateNavStyling(realm);
+
+            if (realm === 'yang' || realm === 'yin') {
+                populateRegionDropdown(realm);
+                renderCategoryPills(realm);
+                renderCards(realm);
+            } else if (realm === 'agora') {
+                renderAgoraFeed();
+            }
+
+            if (!skipUrlSync) {
+                updateDeepLinkUrl(realm, null);
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Update Top Navigation Styling for Active Realm
+        function updateNavStyling(realm) {
+            const brandBtn = document.getElementById('nav-brand-btn');
+            const pillGroup = document.getElementById('nav-pill-group');
+            const isLight = realm === 'yang';
+
+            if (brandBtn) {
+                brandBtn.className = isLight
+                    ? 'group flex items-center gap-3 px-3.5 py-2 rounded-full backdrop-blur-md border transition-all duration-300 shadow-sm bg-white/85 border-yang-border text-yang-ink hover:bg-white'
+                    : 'group flex items-center gap-3 px-3.5 py-2 rounded-full backdrop-blur-md border transition-all duration-300 shadow-sm bg-white/10 border-white/15 text-white hover:bg-white/20';
+            }
+
+            if (pillGroup) {
+                pillGroup.className = isLight
+                    ? 'flex items-center gap-1.5 sm:gap-2 p-1.5 rounded-full backdrop-blur-md border transition-all duration-300 shadow-sm bg-white/85 border-yang-border text-yang-ink'
+                    : 'flex items-center gap-1.5 sm:gap-2 p-1.5 rounded-full backdrop-blur-md border transition-all duration-300 shadow-sm bg-black/40 border-white/15 text-white';
+            }
+
+            ['yang', 'balance', 'yin', 'agora'].forEach(tab => {
+                const btn = document.getElementById(`btn-nav-${tab}`);
+                if (!btn) return;
+                const active = tab === realm;
+                if (active) {
+                    if (tab === 'yang') {
+                        btn.className = 'px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 flex items-center gap-1.5 bg-amber-400 text-black shadow-sm';
+                    } else if (tab === 'yin') {
+                        btn.className = 'px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 flex items-center gap-1.5 bg-red-600 text-white shadow-sm';
+                    } else if (tab === 'agora') {
+                        btn.className = 'px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 flex items-center gap-1.5 bg-emerald-400 text-black shadow-sm';
+                    } else {
+                        btn.className = 'px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 bg-white text-black shadow-sm';
+                    }
+                } else {
+                    btn.className = isLight
+                        ? 'px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 flex items-center gap-1.5 text-yang-muted hover:text-yang-ink hover:bg-black/5'
+                        : 'px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 flex items-center gap-1.5 text-gray-300 hover:text-white hover:bg-white/10';
+                }
+            });
+
+            ['btn-nav-share', 'btn-nav-export', 'btn-nav-import', 'btn-nav-add'].forEach(id => {
+                const el = document.getElementById(id);
+                if (!el) return;
+                el.className = isLight
+                    ? 'cursor-pointer px-3 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium backdrop-blur-md border transition-all duration-300 flex items-center gap-1.5 shadow-sm bg-white/85 border-yang-border text-yang-ink hover:bg-white'
+                    : 'cursor-pointer px-3 sm:px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium backdrop-blur-md border transition-all duration-300 flex items-center gap-1.5 shadow-sm bg-white/10 border-white/15 text-white hover:bg-white/20';
+            });
+        }
+
+        // Deep-Link URL Synchronization (?realm=yang&id=yang-1)
+        function updateDeepLinkUrl(realm, recordId) {
+            try {
+                const url = new URL(window.location.href);
+                if (realm && realm !== 'balance') {
+                    url.searchParams.set('realm', realm);
+                } else {
+                    url.searchParams.delete('realm');
+                }
+                if (recordId) {
+                    url.searchParams.set('id', recordId);
+                } else {
+                    url.searchParams.delete('id');
+                }
+                window.history.replaceState({}, '', url.toString());
+            } catch (e) {
+                // Ignore history errors in restricted sandbox frames
+            }
+        }
+
+        function shareSpecificChronicle(realm, id) {
+            const item = (records[realm] || []).find(r => r.id === id);
+            if (!item) return;
+
+            let shareUrl = window.location.href;
+            try {
+                const url = new URL(window.location.href);
+                url.searchParams.set('realm', realm);
+                url.searchParams.set('id', id);
+                shareUrl = url.toString();
+            } catch (e) {}
+
+            const sideLabel = realm === 'yang' ? '☀ Yang (Builders of Harmony)' : '☾ Yin (Chronicles of Accountability)';
+            const payload = `${item.title} (${item.era}) — ${sideLabel}\nThe Tao of Humanity: ${shareUrl}`;
+
+            copyTextSafe(payload, `Direct link & summary for "${item.title}" copied!`);
+        }
+
+        function copyTextSafe(text, successMessage) {
+            try {
+                const tempInput = document.createElement('textarea');
+                tempInput.value = text;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                document.execCommand('copy');
+                document.body.removeChild(tempInput);
+                showToast(successMessage);
+            } catch (err) {
+                showToast('Ready to share!');
+            }
+        }
+
+        // Populate Unique Regions per Realm
+        function populateRegionDropdown(realm) {
+            const select = document.getElementById(`${realm}-region`);
+            if (!select) return;
+            const currentVal = select.value || 'All';
+            const list = records[realm] || [];
+            const regions = ['All', ...new Set(list.map(r => r.region).filter(Boolean))].sort((a, b) => a === 'All' ? -1 : b === 'All' ? 1 : a.localeCompare(b));
+            select.innerHTML = regions.map(reg => `<option value="${escapeHtml(reg)}">${reg === 'All' ? 'All Regions' : escapeHtml(reg)}</option>`).join('');
+            if (regions.includes(currentVal)) select.value = currentVal;
+        }
+
+        // Render Category Filter Pills (only categories present in dataset + All)
+        function renderCategoryPills(realm) {
+            const container = document.getElementById(`${realm}-categories`);
+            const list = records[realm] || [];
+            const presentCats = new Set(list.map(item => item.category));
+            const cats = ['All', ...CATEGORIES[realm].filter(c => c !== 'All' && presentCats.has(c))];
+            // Include any custom categories added by user
+            list.forEach(item => {
+                if (item.category && !cats.includes(item.category)) cats.push(item.category);
+            });
+
+            const activeCat = selectedCategory[realm];
+
+            container.innerHTML = cats.map(cat => {
+                const isActive = cat === activeCat;
+                let btnClasses = '';
+                if (realm === 'yang') {
+                    btnClasses = isActive
+                        ? 'bg-yang-ink text-white border-yang-ink shadow-sm'
+                        : 'bg-white text-yang-muted border-yang-border hover:border-yang-gold hover:text-yang-ink';
+                } else {
+                    btnClasses = isActive
+                        ? 'bg-red-600 text-white border-red-600 shadow-sm'
+                        : 'bg-yin-card text-yin-muted border-yin-border hover:border-red-400 hover:text-yin-ink';
+                }
+                return `<button onclick="selectCategory('${realm}', '${cat.replace(/'/g, "\\'")}')" class="px-3.5 py-1.5 rounded-full text-xs font-medium border transition-all ${btnClasses}">${escapeHtml(cat)}</button>`;
+            }).join('');
+        }
+
+        function selectCategory(realm, category) {
+            selectedCategory[realm] = category;
+            renderCategoryPills(realm);
+            renderCards(realm);
+        }
+
+        // Render Interactive Cards for Yang or Yin
+        function renderCards(realm) {
+            const grid = document.getElementById(`${realm}-grid`);
+            const searchInput = document.getElementById(`${realm}-search`);
+            const regionSelect = document.getElementById(`${realm}-region`);
+            const countStat = document.getElementById(`${realm}-count-stat`);
+            const regionsStat = document.getElementById(`${realm}-regions-stat`);
+
+            const query = (searchInput ? searchInput.value : '').toLowerCase().trim();
+            const selectedReg = regionSelect ? regionSelect.value : 'All';
+            const activeCat = selectedCategory[realm];
+            const list = records[realm] || [];
+
+            countStat.textContent = list.length;
+            if (regionsStat) {
+                const uniqueRegs = new Set(list.map(r => r.region).filter(Boolean));
+                regionsStat.textContent = uniqueRegs.size;
+            }
+
+            const filtered = list.filter(item => {
+                const matchesCat = activeCat === 'All' || item.category === activeCat;
+                const matchesReg = selectedReg === 'All' || item.region === selectedReg;
+                const matchesSearch = !query ||
+                    item.title.toLowerCase().includes(query) ||
+                    item.actors.toLowerCase().includes(query) ||
+                    (item.beneficiaries && item.beneficiaries.toLowerCase().includes(query)) ||
+                    item.summary.toLowerCase().includes(query) ||
+                    item.outcome.toLowerCase().includes(query) ||
+                    item.era.toLowerCase().includes(query) ||
+                    (item.region && item.region.toLowerCase().includes(query));
+                return matchesCat && matchesReg && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-16 rounded-3xl border border-dashed ${realm === 'yang' ? 'border-yang-border text-yang-muted' : 'border-yin-border text-yin-muted'}">
+                        <p class="font-serif italic text-xl mb-2">No chronicles match your current filter.</p>
+                        <button onclick="clearFilters('${realm}')" class="text-xs font-semibold underline">Clear search & filters</button>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(item => {
+                if (realm === 'yang') {
+                    return `
+                        <article class="group rounded-3xl bg-yang-card border border-yang-border p-6 flex flex-col justify-between shadow-sm hover:shadow-md hover:border-yang-gold/60 transition-all duration-300">
+                            <div>
+                                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                                    <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-amber-500/10 text-yang-gold border border-amber-500/20">
+                                        ${escapeHtml(item.category)}
+                                    </span>
+                                    <span class="text-xs font-medium text-yang-muted">${escapeHtml(item.region || 'Global')} · ${escapeHtml(item.era)}</span>
+                                </div>
+                                <h3 class="font-display text-xl font-bold text-yang-ink group-hover:text-yang-gold transition-colors mb-2.5 leading-snug">
+                                    ${escapeHtml(item.title)}
+                                </h3>
+                                <div class="space-y-2 mb-3">
+                                    <p class="text-xs font-medium text-yang-sage line-clamp-2">
+                                        <span class="uppercase tracking-wider text-[10px] opacity-75 block">Architects & Builders:</span>
+                                        ${escapeHtml(item.actors)}
+                                    </p>
+                                    ${item.beneficiaries ? `
+                                    <p class="text-xs text-yang-ink/80 line-clamp-1">
+                                        <span class="uppercase tracking-wider text-[10px] text-yang-muted">Enablers: </span>
+                                        ${escapeHtml(item.beneficiaries)}
+                                    </p>` : ''}
+                                </div>
+                                <p class="text-sm text-yang-muted leading-relaxed line-clamp-3 mb-4">
+                                    ${escapeHtml(item.outcome)}
+                                </p>
+                            </div>
+
+                            <div class="pt-4 border-t border-yang-border flex items-center justify-between gap-2">
+                                <div class="flex flex-wrap gap-1.5">
+                                    ${(item.links || []).slice(0, 2).map(l => `
+                                        <a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer"
+                                           class="inline-flex items-center gap-1 text-[11px] font-medium px-2.5 py-1 rounded-full bg-[#FAF8F5] hover:bg-amber-500/15 text-yang-ink border border-yang-border transition">
+                                            <span>${escapeHtml(l.label)}</span>
+                                            <span>&#8599;</span>
+                                        </a>
+                                    `).join('')}
+                                </div>
+                                <div class="flex items-center gap-1 shrink-0">
+                                    <button onclick="shareSpecificChronicle('yang', '${item.id}')" title="Share Direct Link"
+                                            class="p-1.5 rounded-full text-yang-muted hover:text-yang-gold hover:bg-amber-500/10 transition">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/>
+                                        </svg>
+                                    </button>
+                                    <button onclick="openDetailModal('yang', '${item.id}')"
+                                            class="text-xs font-semibold text-yang-gold hover:underline py-1 px-2">
+                                        Inspect &rarr;
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                    `;
+                } else {
+                    return `
+                        <article class="group rounded-3xl bg-yin-card border border-yin-border p-6 flex flex-col justify-between shadow-lg hover:border-red-500/50 transition-all duration-300">
+                            <div>
+                                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                                    <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-red-500/10 text-red-400 border border-red-500/20">
+                                        ${escapeHtml(item.category)}
+                                    </span>
+                                    <span class="text-xs font-medium text-yin-muted">${escapeHtml(item.region || 'Global')} · ${escapeHtml(item.era)}</span>
+                                </div>
+                                <h3 class="font-display text-xl font-bold text-yin-ink group-hover:text-red-400 transition-colors mb-2.5 leading-snug">
+                                    ${escapeHtml(item.title)}
+                                </h3>
+                                <div class="space-y-2 mb-3">
+                                    <p class="text-xs font-medium text-amber-400/90 line-clamp-2">
+                                        <span class="uppercase tracking-wider text-[10px] text-yin-muted block">Orchestrators & Enablers:</span>
+                                        ${escapeHtml(item.actors)}
+                                    </p>
+                                    ${item.beneficiaries ? `
+                                    <p class="text-xs text-red-300/80 line-clamp-1">
+                                        <span class="uppercase tracking-wider text-[10px] text-yin-muted">Beneficiaries: </span>
+                                        ${escapeHtml(item.beneficiaries)}
+                                    </p>` : ''}
+                                </div>
+                                <p class="text-sm text-yin-muted leading-relaxed line-clamp-3 mb-4">
+                                    ${escapeHtml(item.summary)}
+                                </p>
+                            </div>
+
+                            <div class="pt-4 border-t border-yin-border flex items-center justify-between gap-2">
+                                <div class="flex flex-wrap gap-1.5">
+                                    ${(item.links || []).slice(0, 2).map(l => `
+                                        <a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer"
+                                           class="inline-flex items-center gap-1 text-[11px] font-medium px-2.5 py-1 rounded-full bg-white/5 hover:bg-red-500/15 text-yin-ink border border-yin-border transition">
+                                            <span>${escapeHtml(l.label)}</span>
+                                            <span>&#8599;</span>
+                                        </a>
+                                    `).join('')}
+                                </div>
+                                <div class="flex items-center gap-1 shrink-0">
+                                    <button onclick="shareSpecificChronicle('yin', '${item.id}')" title="Share Direct Link"
+                                            class="p-1.5 rounded-full text-yin-muted hover:text-red-400 hover:bg-red-500/10 transition">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/>
+                                        </svg>
+                                    </button>
+                                    <button onclick="openDetailModal('yin', '${item.id}')"
+                                            class="text-xs font-semibold text-red-400 hover:underline py-1 px-2">
+                                        Inspect &rarr;
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                    `;
+                }
+            }).join('');
+        }
+
+        function clearFilters(realm) {
+            selectedCategory[realm] = 'All';
+            document.getElementById(`${realm}-search`).value = '';
+            const regSelect = document.getElementById(`${realm}-region`);
+            if (regSelect) regSelect.value = 'All';
+            renderCategoryPills(realm);
+            renderCards(realm);
+        }
+
+        // Inspect Detail Modal Logic
+        function openDetailModal(realm, id) {
+            const item = (records[realm] || []).find(r => r.id === id);
+            if (!item) return;
+
+            const modal = document.getElementById('detail-modal');
+            const card = document.getElementById('detail-modal-card');
+            const badge = document.getElementById('modal-badge');
+            const regionBadge = document.getElementById('modal-region-badge');
+
+            if (realm === 'yang') {
+                card.className = 'w-full max-w-2xl rounded-3xl p-6 sm:p-8 shadow-2xl border max-h-[90vh] overflow-y-auto transition-all bg-[#FAF8F5] text-[#1F2421] border-yang-border';
+                badge.className = 'inline-block px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-amber-500/15 text-yang-gold border border-amber-500/30';
+                document.getElementById('modal-actors-label').textContent = 'Architects & Builders';
+                document.getElementById('modal-beneficiaries-label').textContent = 'Enablers & Coalitions';
+                document.getElementById('modal-summary-label').textContent = 'Historical Context & Action';
+                document.getElementById('modal-outcome-label').textContent = 'Measurable Positive Impact & Legacy';
+            } else {
+                card.className = 'w-full max-w-2xl rounded-3xl p-6 sm:p-8 shadow-2xl border max-h-[90vh] overflow-y-auto transition-all bg-[#14161B] text-[#ECEEF2] border-yin-border';
+                badge.className = 'inline-block px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-red-500/15 text-red-400 border border-red-500/30';
+                document.getElementById('modal-actors-label').textContent = 'Orchestrators & Enablers';
+                document.getElementById('modal-beneficiaries-label').textContent = 'Primary Beneficiaries & Mechanisms';
+                document.getElementById('modal-summary-label').textContent = 'Documented Offense & Scope';
+                document.getElementById('modal-outcome-label').textContent = 'Human Toll & Accountability Outcome';
+            }
+
+            badge.textContent = item.category;
+            regionBadge.textContent = item.region || 'Global';
+            document.getElementById('modal-title').textContent = item.title;
+            document.getElementById('modal-era').textContent = `Era / Timeline: ${item.era}`;
+            document.getElementById('modal-actors').textContent = item.actors;
+            document.getElementById('modal-beneficiaries').textContent = item.beneficiaries || 'Documented institutional & societal networks';
+            document.getElementById('modal-summary').textContent = item.summary;
+            document.getElementById('modal-outcome').textContent = item.outcome;
+
+            const shareBtn = document.getElementById('modal-share-btn');
+            if (shareBtn) {
+                shareBtn.onclick = () => shareSpecificChronicle(realm, id);
+            }
+            updateDeepLinkUrl(realm, id);
+
+            const linksContainer = document.getElementById('modal-links');
+            if (item.links && item.links.length > 0) {
+                linksContainer.innerHTML = item.links.map(l => `
+                    <a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold border border-current/20 hover:bg-current/10 transition">
+                        <span>${escapeHtml(l.label)}</span>
+                        <span>&#8599;</span>
+                    </a>
+                `).join('');
+            } else {
+                linksContainer.innerHTML = '<span class="text-xs opacity-60">No external links attached to this custom record.</span>';
+            }
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeDetailModal() {
+            const modal = document.getElementById('detail-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            updateDeepLinkUrl(currentRealm, null);
+        }
+
+        function openCharterModal() {
+            const modal = document.getElementById('charter-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeCharterModal() {
+            const modal = document.getElementById('charter-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Dynamic PWA Web App Manifest Injection
+        function initPWAManifest() {
+            try {
+                const iconSvg = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%2314161B' stroke='%23B8860B' stroke-width='4'/%3E%3Cpath d='M50,2 A48,48 0 0,0 50,98 A24,24 0 0,0 50,50 A24,24 0 0,1 50,2 Z' fill='%23FAF8F5'/%3E%3Ccircle cx='50' cy='26' r='7' fill='%2314161B'/%3E%3Ccircle cx='50' cy='74' r='7' fill='%23FAF8F5'/%3E%3C/svg%3E";
+                const manifest = {
+                    name: 'The Tao of Humanity — Yin & Yang Global Chronicles',
+                    short_name: 'Tao of Humanity',
+                    description: 'Dual ledger of global peacebuilders (Yang) and historical accountability (Yin).',
+                    start_url: './',
+                    display: 'standalone',
+                    background_color: '#121317',
+                    theme_color: '#121317',
+                    icons: [
+                        { src: iconSvg, sizes: '192x192', type: 'image/svg+xml' },
+                        { src: iconSvg, sizes: '512x512', type: 'image/svg+xml' }
+                    ]
+                };
+                const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+                const manifestUrl = URL.createObjectURL(blob);
+                const linkEl = document.getElementById('pwa-manifest-link');
+                if (linkEl) linkEl.href = manifestUrl;
+            } catch (e) {}
+        }
+
+        // Restore Deep-Linked Realm or Chronicle on Page Load
+        function handleInitialDeepLink() {
+            try {
+                const params = new URLSearchParams(window.location.search);
+                const realm = params.get('realm');
+                const id = params.get('id');
+                if (realm && ['yang', 'yin', 'agora'].includes(realm)) {
+                    switchRealm(realm, true);
+                    if (id && (realm === 'yang' || realm === 'yin')) {
+                        setTimeout(() => openDetailModal(realm, id), 120);
+                    }
+                }
+            } catch (e) {}
+        }
+
+        // Add New Record Modal Logic
+        function openAddModal() {
+            const modal = document.getElementById('add-modal');
+            // Pre-select current realm if inside Yang or Yin
+            if (currentRealm === 'yin') {
+                document.querySelector('input[name="realm"][value="yin"]').checked = true;
+            } else {
+                document.querySelector('input[name="realm"][value="yang"]').checked = true;
+            }
+            updateFormCategories();
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeAddModal() {
+            const modal = document.getElementById('add-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function updateFormCategories() {
+            const realm = document.querySelector('input[name="realm"]:checked').value;
+            const select = document.getElementById('input-category');
+            const cats = CATEGORIES[realm].filter(c => c !== 'All');
+            select.innerHTML = cats.map(c => `<option value="${c}">${c}</option>`).join('');
+
+            if (realm === 'yang') {
+                document.getElementById('label-actors').textContent = 'Architects & Builders *';
+                document.getElementById('label-beneficiaries').textContent = 'Enablers & Coalitions *';
+                document.getElementById('label-outcome').textContent = 'Measurable Positive Impact *';
+            } else {
+                document.getElementById('label-actors').textContent = 'Orchestrators & Enablers *';
+                document.getElementById('label-beneficiaries').textContent = 'Primary Beneficiaries & Mechanisms *';
+                document.getElementById('label-outcome').textContent = 'Human Toll & Accountability Outcome *';
+            }
+        }
+
+        function handleAddSubmit(e) {
+            e.preventDefault();
+            const realm = document.querySelector('input[name="realm"]:checked').value;
+            const title = document.getElementById('input-title').value.trim();
+            const era = document.getElementById('input-era').value.trim();
+            const category = document.getElementById('input-category').value;
+            const region = document.getElementById('input-region').value;
+            const actors = document.getElementById('input-actors').value.trim();
+            const beneficiaries = document.getElementById('input-beneficiaries').value.trim();
+            const summary = document.getElementById('input-summary').value.trim();
+            const outcome = document.getElementById('input-outcome').value.trim();
+            const linkLabel = document.getElementById('input-link-label').value.trim();
+            const linkUrl = document.getElementById('input-link-url').value.trim();
+
+            const links = [];
+            if (linkUrl) {
+                links.push({
+                    label: linkLabel || 'External Source',
+                    url: linkUrl
+                });
+            }
+
+            const newRecord = {
+                id: `${realm}-${Date.now()}`,
+                title,
+                era,
+                region,
+                category,
+                actors,
+                beneficiaries,
+                summary,
+                outcome,
+                links
+            };
+
+            records[realm].unshift(newRecord);
+            saveRecords();
+
+            document.getElementById('add-record-form').reset();
+            closeAddModal();
+            switchRealm(realm);
+            showToast(`Added "${title}" to the ${realm === 'yang' ? 'Heavenly (Yang)' : 'Shadow (Yin)'} Realm.`);
+        }
+
+        // JSON Export & Import Backup
+        function exportLedgerJSON() {
+            try {
+                const payload = {
+                    exportedAt: new Date().toISOString(),
+                    application: 'The Tao of Humanity — Yin & Yang Global Chronicles',
+                    records
+                };
+                const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `tao-of-humanity-ledger-${new Date().toISOString().slice(0, 10)}.json`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                showToast('Dual ledger exported as JSON.');
+            } catch (err) {
+                showToast('Unable to export ledger file.');
+            }
+        }
+
+        // Copy Shareable Summary to Clipboard (execCommand fallback for iframe safety)
+        function copyShareSummary() {
+            const currentUrl = window.location.href;
+            const shareText = `The Tao of Humanity — Yin & Yang Global Chronicles\nExplore ${records.yang.length} Builders of Peace & Global Flourishing (Yang) balanced alongside ${records.yin.length} Chronicles of Historical Atrocities & Accountability (Yin).\n${currentUrl}`;
+            copyTextSafe(shareText, 'Shareable link & summary copied to clipboard!');
+        }
+
+        // =====================================================================
+        // COMMUNITY AGORA & LEDGER PROPOSALS LOGIC
+        // =====================================================================
+        function getAllAgoraPosts() {
+            return [...(window.agoraCloudPosts || []), ...(window.agoraLocalPosts || []), ...SEED_AGORA_POSTS];
+        }
+
+        function toggleProposalFields() {
+            const selectedType = document.querySelector('input[name="postType"]:checked').value;
+            const fieldsBox = document.getElementById('agora-proposal-fields');
+            if (selectedType === 'discussion') {
+                fieldsBox.classList.add('hidden');
+                document.getElementById('agora-message-label').textContent = 'Message / Reflection *';
+            } else {
+                fieldsBox.classList.remove('hidden');
+                document.getElementById('agora-message-label').textContent = 'Historical Summary & Measurable Outcome *';
+                if (selectedType === 'proposal-yang') {
+                    document.getElementById('agora-actors-label').textContent = 'Architects & Builders';
+                    document.getElementById('agora-beneficiaries-label').textContent = 'Enablers & Coalitions';
+                } else {
+                    document.getElementById('agora-actors-label').textContent = 'Orchestrators & Enablers';
+                    document.getElementById('agora-beneficiaries-label').textContent = 'Primary Beneficiaries';
+                }
+            }
+        }
+
+        function setAgoraFilter(filter) {
+            agoraFilter = filter;
+            ['all', 'discussion', 'proposal-yang', 'proposal-yin'].forEach(key => {
+                const btn = document.getElementById(`agora-filter-${key}`);
+                if (!btn) return;
+                if (key === filter) {
+                    btn.className = 'px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-black transition';
+                } else {
+                    btn.className = 'px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/10 text-gray-300 hover:bg-white/20 transition';
+                }
+            });
+            renderAgoraFeed();
+        }
+
+        async function handleAgoraSubmit(e) {
+            e.preventDefault();
+            const type = document.querySelector('input[name="postType"]:checked').value;
+            const author = document.getElementById('agora-author').value.trim() || 'Anonymous Traveler';
+            const topic = document.getElementById('agora-topic').value.trim();
+            const message = document.getElementById('agora-message').value.trim();
+
+            const postObj = {
+                type,
+                author,
+                topic,
+                message,
+                endorsements: 1,
+                createdAt: Date.now()
+            };
+
+            if (type !== 'discussion') {
+                postObj.era = document.getElementById('agora-era').value.trim() || 'Modern Era';
+                postObj.region = document.getElementById('agora-region').value || 'Global';
+                postObj.actors = document.getElementById('agora-actors').value.trim() || 'Community-documented actors';
+                postObj.beneficiaries = document.getElementById('agora-beneficiaries').value.trim() || 'Documented beneficiaries / coalitions';
+                postObj.url = document.getElementById('agora-url').value.trim();
+            }
+
+            try {
+                await window.submitAgoraCloudPost(postObj);
+                document.getElementById('agora-form').reset();
+                toggleProposalFields();
+                showToast(type === 'discussion' ? 'Reflection posted to the Community Agora!' : 'Chronicle proposal posted for community review!');
+            } catch (err) {
+                showToast('Could not publish post right now.');
+            }
+        }
+
+        function promoteProposalToLedger(postId) {
+            const post = getAllAgoraPosts().find(p => p.id === postId);
+            if (!post || post.type === 'discussion') return;
+
+            const realm = post.type === 'proposal-yang' ? 'yang' : 'yin';
+            const exists = (records[realm] || []).some(r => r.title.toLowerCase() === post.topic.toLowerCase());
+            if (exists) {
+                showToast('This chronicle is already in your ledger.');
+                return;
+            }
+
+            const newEntry = {
+                id: `${realm}-prop-${Date.now()}`,
+                title: post.topic,
+                era: post.era || 'Documented Era',
+                region: post.region || 'Global',
+                category: realm === 'yang' ? 'Diplomacy & Peace' : 'Crimes Against Humanity',
+                actors: post.actors || post.author,
+                beneficiaries: post.beneficiaries || 'Community-verified historical record',
+                summary: post.message,
+                outcome: post.message,
+                links: post.url ? [{ label: 'Community Reference', url: post.url }] : []
+            };
+
+            records[realm].unshift(newEntry);
+            saveRecords();
+            showToast(`Added "${post.topic}" to the ${realm === 'yang' ? 'Yang (Heavenly)' : 'Yin (Shadow)'} Ledger!`);
+        }
+
+        function renderAgoraFeed() {
+            const allPosts = getAllAgoraPosts();
+            const portalCount = document.getElementById('portal-agora-count');
+            const postsStat = document.getElementById('agora-posts-stat');
+            const proposalsStat = document.getElementById('agora-proposals-stat');
+
+            if (portalCount) portalCount.textContent = allPosts.length;
+            if (postsStat) postsStat.textContent = allPosts.length;
+            if (proposalsStat) proposalsStat.textContent = allPosts.filter(p => p.type !== 'discussion').length;
+
+            const feed = document.getElementById('agora-feed');
+            if (!feed) return;
+
+            const filtered = agoraFilter === 'all' ? allPosts : allPosts.filter(p => p.type === agoraFilter);
+
+            if (filtered.length === 0) {
+                feed.innerHTML = `
+                    <div class="rounded-3xl border border-dashed border-white/15 p-10 text-center text-gray-400">
+                        <p class="font-serif italic text-lg">No posts in this category yet. Be the first to contribute!</p>
+                    </div>
+                `;
+                return;
+            }
+
+            feed.innerHTML = filtered.map(post => {
+                const isYangProp = post.type === 'proposal-yang';
+                const isYinProp = post.type === 'proposal-yin';
+                const badgeClass = isYangProp
+                    ? 'bg-amber-500/15 text-amber-300 border-amber-500/30'
+                    : isYinProp
+                        ? 'bg-red-500/15 text-red-300 border-red-500/30'
+                        : 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30';
+                const badgeLabel = isYangProp
+                    ? '☀ Yang Ledger Proposal'
+                    : isYinProp
+                        ? '☾ Yin Ledger Proposal'
+                        : '💬 Community Reflection';
+                const timeLabel = post.createdAt ? new Date(post.createdAt).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' }) : 'Recent';
+
+                return `
+                    <article class="rounded-3xl bg-[#151820] border border-white/15 p-6 shadow-lg transition hover:border-white/25">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full text-[11px] font-semibold border ${badgeClass}">
+                                ${badgeLabel}
+                            </span>
+                            <span class="text-xs text-gray-400">Posted by <strong class="text-gray-200">${escapeHtml(post.author)}</strong> · ${timeLabel}</span>
+                        </div>
+                        <h3 class="font-display text-lg sm:text-xl font-bold text-white mb-2">
+                            ${escapeHtml(post.topic)}
+                        </h3>
+                        ${post.type !== 'discussion' ? `
+                            <div class="mb-3 p-3 rounded-2xl bg-white/[0.03] border border-white/10 text-xs space-y-1 text-gray-300">
+                                <div><span class="text-gray-400 uppercase text-[10px]">Scope:</span> ${escapeHtml(post.region || 'Global')} · ${escapeHtml(post.era || 'Documented')}</div>
+                                ${post.actors ? `<div><span class="text-gray-400 uppercase text-[10px]">Key Actors:</span> ${escapeHtml(post.actors)}</div>` : ''}
+                                ${post.beneficiaries ? `<div><span class="text-gray-400 uppercase text-[10px]">Enablers / Beneficiaries:</span> ${escapeHtml(post.beneficiaries)}</div>` : ''}
+                            </div>
+                        ` : ''}
+                        <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                            ${escapeHtml(post.message)}
+                        </p>
+                        <div class="pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                            <div class="flex items-center gap-2">
+                                <button onclick="window.endorseAgoraCloudPost('${post.id}')" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/15 border border-white/10 text-xs font-medium text-gray-200 transition flex items-center gap-1.5">
+                                    <span>▲ Endorse</span>
+                                    <span class="font-bold text-emerald-300">${post.endorsements || 0}</span>
+                                </button>
+                                ${post.url ? `
+                                    <a href="${escapeHtml(post.url)}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/15 border border-white/10 text-xs text-gray-300 transition">
+                                        Source &#8599;
+                                    </a>
+                                ` : ''}
+                            </div>
+                            ${post.type !== 'discussion' ? `
+                                <button onclick="promoteProposalToLedger('${post.id}')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold ${isYangProp ? 'bg-amber-500 text-black hover:bg-amber-400' : 'bg-red-600 text-white hover:bg-red-500'} transition">
+                                    + Add Proposal to My Ledger
+                                </button>
+                            ` : ''}
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+        window.renderAgoraFeed = renderAgoraFeed;
+
+        // Import Ledger JSON Backup
+        function importLedgerJSON(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const parsed = JSON.parse(e.target.result);
+                    const imported = parsed.records || parsed;
+                    if (imported && Array.isArray(imported.yang) && Array.isArray(imported.yin)) {
+                        records = imported;
+                        saveRecords();
+                        if (currentRealm === 'yang' || currentRealm === 'yin') {
+                            populateRegionDropdown(currentRealm);
+                            renderCategoryPills(currentRealm);
+                            renderCards(currentRealm);
+                        }
+                        showToast(`Imported ${records.yang.length} Yang & ${records.yin.length} Yin chronicles.`);
+                    } else {
+                        showToast('Invalid JSON format: missing yang/yin arrays.');
+                    }
+                } catch (err) {
+                    showToast('Could not parse JSON file.');
+                }
+                event.target.value = '';
+            };
+            reader.readAsText(file);
+        }
+
+        // Reset Confirmation Dialog (No native confirm/alert)
+        function promptResetData() {
+            const dialog = document.getElementById('confirm-dialog');
+            dialog.classList.remove('hidden');
+            dialog.classList.add('flex');
+        }
+
+        function closeConfirmDialog() {
+            const dialog = document.getElementById('confirm-dialog');
+            dialog.classList.add('hidden');
+            dialog.classList.remove('flex');
+        }
+
+        function executeResetData() {
+            records = JSON.parse(JSON.stringify(DEFAULT_DATA));
+            saveRecords();
+            closeConfirmDialog();
+            if (currentRealm === 'yang' || currentRealm === 'yin') {
+                populateRegionDropdown(currentRealm);
+                renderCategoryPills(currentRealm);
+                renderCards(currentRealm);
+            }
+            showToast('Ledger restored to original 24 curated chronicles.');
+        }
+
+        // Toast Notification Helper
+        function showToast(msg) {
+            const toast = document.getElementById('toast-banner');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3400);
+        }
+
+        // XSS Safe Escaping Helper
+        function escapeHtml(str) {
+            if (!str) return '';
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
+        }
+
+        // Keyboard Accessibility (Escape closes modals, Enter activates SVG halves)
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeDetailModal();
+                closeAddModal();
+                closeConfirmDialog();
+                closeCharterModal();
+            }
+        });
+
+        document.getElementById('svg-yang-group').addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                switchRealm('yang');
+            }
+        });
+
+        document.getElementById('svg-yin-group').addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                switchRealm('yin');
+            }
+        });
+
+        // Initialize App
+        window.addEventListener('DOMContentLoaded', () => {
+            initPWAManifest();
+            loadRecords();
+            updateNavStyling('balance');
+            renderAgoraFeed();
+            handleInitialDeepLink();
+        });
+    </script>
+</body>
+</html>
